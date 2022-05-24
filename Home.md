@@ -64,11 +64,11 @@ The new digitalized process is shown on the following Figure.
 
 **MORE DETAILED DESCRIPTION? Like step by step**
  
-1.	The process starts with a google form filled out by a submitter. **(add screenshot of the form)**
+1.	The process starts with a google form filled out by a submitter.
 ![Google Form 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/1_google_form.png)
 ![Google Form 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_google_form.png)
 2.	The data then is stored in the customer database by submitting the application form **(add screenshot of the Google Sheet - should we enter some "real" data there because now we have always the same test row) **
-3.	Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and then the process starts automatically. **(rewrite this sentence!!! ) (add scenario screenshot showing some context) plus screenshot from Camunda also with visible namings **
+3.	Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically.  (add scenario screenshot showing some context) plus screenshot from Camunda also with visible namings **
 4.	**next step and several screenshots**
 
 
