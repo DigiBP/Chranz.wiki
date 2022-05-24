@@ -123,8 +123,7 @@ From every step
 | AS-IS process | Description   |TO-BE process  | Description   |      Link     |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ![as-is start](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_start.PNG)  | Content Cell  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_start.PNG)| Content Cell  | Content Cell  | 
-| xxx  | Content Cell  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_uclassify.PNG)| Content Cell  | Content Cell  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_check_idea.PNG)  | Content Cell  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_check_idea.PNG)| Content Cell  | Content Cell  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_check_idea.PNG)  | Content Cell  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_check_idea.PNG) ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_uclassify.PNG)| Content Cell  | Content Cell  |
 | xxx  | Content Cell  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_relevance.PNG)| Content Cell  | Content Cell  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_1.PNG)  | Content Cell  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_1.PNG)  | Content Cell  | Content Cell  |
 | xxx  | Content Cell  | !![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_1.PNG)| Content Cell  | Content Cell  |
