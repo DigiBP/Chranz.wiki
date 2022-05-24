@@ -25,7 +25,7 @@ It is also important to develop the platform further in order to remain competit
 
 Nevertheless, the process is still unstructured and not very innovative itself. The ideas and inputs come unstructured by mail from employees or suppliers. The innovation manager and reviews the request. There are no clearly defined rules and the decisions are often subjective as to whether or not to pursue a topic. In case of a rejection, the request is informed. However, if the request is reviewed more deeply, an assignment is made to a business analyst. This analyst then performs a more in-depth analysis to determine whether the idea is fundamentally feasible. The decision is then communicated back to the Innovation Manager. An e-mail is also sent to the client if the idea is not pursued further. If the innovation can be implemented in the existing platform, the Innovation Manager takes it to the Innovation Board. Here a board decides whether the platform is also willing to pay for this idea or not. After the decision, the submitter is informed about the final status. If the answer is positive, the project is put on the roadmap to plan the implementation.  
 
-https://github.com/DigiBP/Chranz/blob/master/Artefact/AS_IS_Process.PNG
+![AS-IS process Chranz]https://github.com/DigiBP/Chranz/blob/master/Artefact/AS_IS_process_01.png
 
  short description of the img goes here?
 
@@ -58,9 +58,9 @@ To sum it up, due to the high level of manual activities, the process has a high
 
 To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured.  
 
-The new digitalized process is shown on the following Figure.  (img to be changed?)
+The new digitalized process is shown on the following Figure.
 
-![Digitalized to-be process Chranz](https://github.com/valeriia111/Chranz/blob/patch-1/to-be%20process%20Chranz.png)
+
 
 MORE DETAILED DESCRIPTION? Like step by step
  
