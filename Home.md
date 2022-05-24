@@ -64,10 +64,12 @@ The new digitalized process is shown on the following Figure.
 
 **MORE DETAILED DESCRIPTION? Like step by step**
  
-1.	The process starts with a google form filled out by a submitter. (add screenshot of the form)
-2.	The data then is stored in the customer database by submitting the application form (add screenshot of the Google Sheet) 
-3.	Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and then the process starts automatically. (rewrite this sentence!!! ) (add scenario screenshot showing some context) plus screenshot from Camunda also with visible namings 
-4.	next step and several screenshots
+1.	The process starts with a google form filled out by a submitter. **(add screenshot of the form)**
+![Google Form 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google%20Form%20Chranz%201.png)
+![Google Form 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google%20Form%20Chranz%202.png)
+2.	The data then is stored in the customer database by submitting the application form **(add screenshot of the Google Sheet - should we enter some "real" data there because now we have always the same test row) **
+3.	Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and then the process starts automatically. **(rewrite this sentence!!! ) (add scenario screenshot showing some context) plus screenshot from Camunda also with visible namings **
+4.	**next step and several screenshots**
 
 
 Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
