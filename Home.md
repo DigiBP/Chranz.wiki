@@ -106,6 +106,8 @@ At the end, the Innovation Board is again informed by mail and, if the decision 
 
 # Decision Table
 Add screenshots and explanations of rules
+![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
+![DMN_topic_relevance](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_relevance.png)
 
 # Live Presentation
 GIFs go here
