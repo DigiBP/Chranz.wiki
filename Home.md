@@ -69,11 +69,12 @@ The new digitalized process is shown on the following Figure.
 ![Google Form 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google_form_02.png)
 2.	The data then is stored in the customer database by submitting the application form **(add screenshot of the Google Sheet - should we enter some "real" data there because now we have always the same test row) **
 3.	Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically.  (add scenario screenshot showing some context) plus screenshot from Camunda also with visible namings **
-![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_dialog_flow.png)
-![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_forms.png)
-![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
+4. ![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_dialog_flow.png)
+5. ![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_forms.png)
+
 ![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
-4.	**next step and several screenshots**
+6.	![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
+7. **next step and several screenshots**
 
 
 Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
@@ -112,6 +113,8 @@ Add screenshots and explanations of rules
 **DESCRIPTION HERE**
 ![DMN_topic_forwarding](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_forwarding.png)
 **DESCRIPTION HERE**
+
+
 
 # Live Presentation
 GIFs go here
