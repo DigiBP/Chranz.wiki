@@ -1,4 +1,4 @@
 Welcome to the Chranz wiki!
 
 
-Test
+Test 22
