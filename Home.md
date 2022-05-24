@@ -120,21 +120,15 @@ From every step
 # Conclusion
 
 
-{| class="wikitable"
-|-
-! '''Question''' !! '''Conclusion'''
-|-
-| [[Datei:Q1 Workshop results.png|mini|alternativtext=Q1 Workshop results|Q1 Workshop results]] || While most students have a negative sentiment about waste in public places, which was expected, there are also a few positive remarks, as "responsiblity", "recycle" and "sort", making visible that students are already aware of the problem and know how everyone could tackle the overall issue of waste.
-|-
-|[[Datei:Q2 Workshop results.png|mini|alternativtext=Q2 Workshop results|Q2 Workshop results]] || The students had a bad prediction of their personal future environment. Trash will cause global warming and affect the future environment in a negative way. 
-|-
-|[[Datei:Q3 Workshop results.png|mini|alternativtext=Q3 Workshop results|Q3 Workshop results]] || Other people are not only considered to treat waste and disposal irresponsibly, but also to be ignorant and selfish about this topic. Altough this might not be the case for each individual, people are nevertheless willing to tell others the consequences to make them aware of the situation.
-|-
-|[[Datei:Q4 Workshop Results.png|mini|alternativtext=Q4 Workshop results|Q4 Workshop results]] || Workshop participants did not only consider removal of trash in nature as a governmental duty, but mainly a duty for everyone. 
-|-
-|[[Datei:Q5 Workshop results.png|mini|alternativtext=Q5 Workshop results|Q5 Workshop results]] || Out of 17 survey participants, only 5 were not willing to either provide funding or to take an active part themselves. 6 participants were willing to act, 3 willing to provide funding and 3 even willing to provide both. As a result, the perception of the personas in the ecosystem has improved and led to the conclusion, that the base of volunteers for CleanUpArmy is bigger than expected. 
-|-
-|[[Datei:Q6 Workshop results.png|mini|alternativtext=Q6 Workshop results|Q6 Workshop results]] || Instead of a main focus on the will to survive as a driver, most participants believed that rather social needs and eros are influencers to fight trash in nature. 
-|-
-|[[Datei:Q7 Workshop results.png|mini|alternativtext=Q7 Workshop results|Q7 Workshop results]] || Altough in Question 7, the majority voted for social needs and eros as the main drivers to clean the nature, the prediction if humanity will survive, looks disheartening as only 5 out of 13 think that humanity will survive. The answers therefore seem to be contradictive as answers to Q8 rather point out that survival should be the main driver to fight trash.
-|}
+| AS-IS process | Description   |TO-BE process  | Description   |      Link     |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
