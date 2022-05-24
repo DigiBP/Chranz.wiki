@@ -74,7 +74,7 @@ The new digitalized process is shown on the following Figure.
 
 ![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
 6.	![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
-![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email_for_submitter.jpeg)![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email_for_submitter_rejection.jpeg)
+|![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email_for_submitter.jpeg)|![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email_for_submitter_rejection.jpeg)|
 7. **next step and several screenshots**
 
 
