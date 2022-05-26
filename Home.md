@@ -107,7 +107,7 @@ At the end, the Innovation Board is again informed by mail and, if the decision 
 
 * Process time could not be reduced as the Innovation Board is needed for final positive decision 
 
-* xxx
+** xxx
 
 # Decision Table
 Add screenshots and explanations of rules
