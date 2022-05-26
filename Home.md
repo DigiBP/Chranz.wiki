@@ -147,6 +147,8 @@ Basically, the problem points could be eliminated and satisfaction increased. On
 
 The next step will be to revise the intranet page for innovation. The form and chatbot can be launched from there. In addition, the rules for accepting or rejecting ideas will be presented transparently. An up-to-date list of topics in progress will also be published. This should further inspire employees to send in their ideas and continue to grow as a community. 
 
+Additional to improve the innovation process the proof of concept could successfully completed. This allows further optimisation in other processes like Roadmap planning or Change Request. If this happen those process can be connected to each other.
+
 **Positive**
 
 * The request is standardized and necessary information are communicated 
@@ -157,10 +159,12 @@ The next step will be to revise the intranet page for innovation. The form and c
 
 * The decisions for a cancellation or go further are clear defined 
 
+* The working time per employee could be reduced due to aumated tasks
+
 **Negative**
 
 * Process time could not be reduced as the Innovation Board is needed for final positive decision
-* xxx
+* The innovation process has no interface to the roadmap or Change Request at the moment. In this case it cannot be forwarded automated, the innovation process has the cancelled and the other process has to started manually
 
 
 
