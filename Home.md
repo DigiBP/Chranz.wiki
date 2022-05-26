@@ -166,11 +166,11 @@ The next step will be to revise the intranet page for innovation. The form and c
 
 # Artefact
 
-[AS-IS Process Chranz BPMN] (https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/AS_IS_process.bpmn)
+[AS-IS Process Chranz BPMN](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/AS_IS_process.bpmn)
 [TO-BE Process Chranz BPMN] linkt to to be process
 [ChatBot] link to dialog flow
-[Google Sheet] (https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)
-[Google Form] (https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
-[Scenario in Make] (https://eu1.make.com/29939/scenarios?folder=23367&tab=all)
-[Workflow in Camunda] (https://digibp.herokuapp.com/camunda/app/tasklist/default/#/?searchQuery=%5B%5D&filter=4802bb7f-f9ef-11ea-a35f-9a370aa1b3d1&sorting=%5B%7B%22sortBy%22:%22created%22,%22sortOrder%22:%22desc%22%7D%5D)
-[Wiki in GitHub] (https://github.com/DigiBP/Chranz/wiki)
+[Google Sheet](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)
+[Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
+[Scenario in Make](https://eu1.make.com/29939/scenarios?folder=23367&tab=all)
+[Workflow in Camunda](https://digibp.herokuapp.com/camunda/app/tasklist/default/#/?searchQuery=%5B%5D&filter=4802bb7f-f9ef-11ea-a35f-9a370aa1b3d1&sorting=%5B%7B%22sortBy%22:%22created%22,%22sortOrder%22:%22desc%22%7D%5D)
+[Wiki in GitHub](https://github.com/DigiBP/Chranz/wiki)
