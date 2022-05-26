@@ -14,7 +14,7 @@ Authors: <br>
 
 # Introduction 
 
-Chranz AG is an SME and works in the banking industry. Chranz AG provides various services for regional banks in areas such as legal, IT management, controlling, risk management and marketing.  
+Chranz AG is a SME and works in the banking industry. Chranz AG provides various services for regional banks in areas such as legal, IT management, controlling, risk management and marketing.  
 
 With the created platform Chranz AG takes over the orchestration of different suppliers and ensures that the bank itself can concentrate in doing banking. The banks themselves can benefit from the larger community by sharing costs and regular exchanges among like-minded people.  
 
@@ -31,17 +31,17 @@ Nevertheless, the process is still unstructured and not very innovative itself. 
 
 ## Issues: 
 
-* Quality of request 
+Quality of request 
 
 * Unstructured by E-Mail with bad information content 
 
 * Must-information are often not covered 
 
-* Innovation ideas are listed on a PowerPoint 
+Innovation ideas are listed on a PowerPoint 
 
 * High error rate due to manual work (forgotten, not current) 
 
-* Unclear where the request is 
+Unclear where the request is 
 
 * The requester get only an information when the idea was cancelled 
 
@@ -49,7 +49,7 @@ Nevertheless, the process is still unstructured and not very innovative itself. 
 
 * No clear rule for decision 
 
-* Innovation Manager and Business Analyst decided more on the feeling than on clear rules 
+Innovation Manager and Business Analyst decided more on the feeling than on clear rules 
 
 
 To sum it up, due to the high level of manual activities, the process has a high potential for errors and is not very transparent. 
@@ -106,7 +106,7 @@ At the end, the Innovation Board is again informed by mail and, if the decision 
 **Negative**
 
 * Process time could not be reduced as the Innovation Board is needed for final positive decision
-  xxx
+* xxx
 
 # Decision Table
 Add screenshots and explanations of rules
