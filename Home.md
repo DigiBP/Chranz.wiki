@@ -39,11 +39,11 @@ __**Quality of request**__
 
 * Must-information are often not published and not covered in the request
 
-Innovation ideas are listed on a PowerPoint **__
+__**Innovation ideas are listed on a PowerPoint**__
 
 * High error rate due to manual work (forgotten, not current) 
 
-__**Unclear where the request is **__
+__**Unclear where the request is**__
 
 * The requester get only an information when the idea was cancelled 
 
