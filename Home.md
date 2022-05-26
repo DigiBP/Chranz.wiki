@@ -61,8 +61,9 @@ To sum it up, due to the high level of manual activities, the process has a high
 To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured.  
 
 The new digitalized process is shown on the following Figure.
-![to-be process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to-be_process_with_webhooks.png)
+![to-be process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)
 
+![TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)
 
 **MORE DETAILED DESCRIPTION? Like step by step**
 
