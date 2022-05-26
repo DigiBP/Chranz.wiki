@@ -165,3 +165,11 @@ The next step will be to revise the intranet page for innovation. The form and c
 
 
 # Artefact
+
+link to as-is process
+linkt to to be process
+link to google sheet
+link to google form 
+link to make
+link to camunda
+link to github wiki
