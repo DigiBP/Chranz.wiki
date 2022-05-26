@@ -33,23 +33,23 @@ Even the process goes about innovation, the process is unstructured and not very
 
 At the moment the innovation process brings some problems. Below they are listed and was considered for the process redesign:
 
-Quality of request 
+__**Quality of request**__ 
 
 * Unstructured by E-Mail with bad information content 
 
 * Must-information are often not published and not covered in the request
 
-Innovation ideas are listed on a PowerPoint 
+Innovation ideas are listed on a PowerPoint **__
 
 * High error rate due to manual work (forgotten, not current) 
 
-Unclear where the request is 
+__**Unclear where the request is **__
 
 * The requester get only an information when the idea was cancelled 
 
 * For the manager in Chranz AG sometimes it is not always clear which request are open and where they are 
 
-No clear rule for decision 
+__**No clear rule for decision**__ 
 
 * Innovation Manager and Business Analyst decided more on the feeling than on clear rules 
 
