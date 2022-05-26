@@ -118,20 +118,6 @@ Also after the decision about the feasibility will be informed automatically aga
 
 At the end, the Innovation Board is again informed by mail and, if the decision is positive, the innovation is placed on the roadmap.  
 
-**Positive**
-
-* The request is standardized and necessary information are communicated 
-
-* For each request it can be checked in Camunda where it is 
-
-* The requester is informed regularly per Mail about the status 
-
-* The decisions for a cancellation or go further are clear defined 
-
-**Negative**
-
-* Process time could not be reduced as the Innovation Board is needed for final positive decision
-* xxx
 
 # Decision Table
 
@@ -161,6 +147,20 @@ Basically, the problem points could be eliminated and satisfaction increased. On
 
 The next step will be to revise the intranet page for innovation. The form and chatbot can be launched from there. In addition, the rules for accepting or rejecting ideas will be presented transparently. An up-to-date list of topics in progress will also be published. This should further inspire employees to send in their ideas and continue to grow as a community. 
 
+**Positive**
+
+* The request is standardized and necessary information are communicated 
+
+* For each request it can be checked in Camunda where it is 
+
+* The requester is informed regularly per Mail about the status 
+
+* The decisions for a cancellation or go further are clear defined 
+
+**Negative**
+
+* Process time could not be reduced as the Innovation Board is needed for final positive decision
+* xxx
 
 
 
