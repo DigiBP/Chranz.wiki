@@ -58,16 +58,19 @@ To sum it up, due to the high level of manual activities, the process has a high
 
 # TO-BE Digitalized Process 
 
-To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured.  
+To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)  
 
 The new digitalized process is shown on the following Figure.
 ![to-be process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)
 
-![TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)
+
 
 **MORE DETAILED DESCRIPTION? Like step by step**
 
 # Comparative analysis
+
+Below a comparison of all steps of the process betweem AS-IS and TO-BE is made to show explicit which task could be improved and which are still done by an employee.
+
 | AS-IS process | Description   |TO-BE process  | Description   |      Link     |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ![as-is start](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_start.PNG)  | The submitter send an manual e-mail to the innovation Manager who has to confirm the receipt manually. The quality of the request is often insufficient, as no clear rules are set and no template exist. | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_start.PNG)| With the new process an idea has to be submitted by a form. All necessary information are submitted. Additional to that the submitter gets an automated e-mail with the confirmation of receipt.  | Content Cell  | 
@@ -131,13 +134,14 @@ At the end, the Innovation Board is again informed by mail and, if the decision 
 * xxx
 
 # Decision Table
-Add screenshots and explanations of rules
-![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
-**DESCRIPTION HERE**
+
+Below all decision tables which are implemented in the process are listed and explained.
+The first decision is made in the beginning of the process. This table will be updated once a year in the managment board after a strategic discussion. For example it was decided that only topics which are established in Switzerland are checked more in detail. The platform does not want to devote an above-average amount of resources to a pilot project. Additional to that some topics are more interesting than others. A reason could be, that in the past several ideas were already declined or the topic does not map with the strategy. 
 ![DMN_topic_relevance](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_relevance.png)
-**DESCRIPTION HERE**
+To automate the process the following decision table shows which business analyst takes responsible for which topic. All topics have a specialist even if the topic is not relevant at the moment. If a change in the first table is made the second decision table is still working.
+![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
+the last table is relevant for the deeper analysis. according to this table the business analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request
 ![DMN_topic_forwarding](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_forwarding.png)
-**DESCRIPTION HERE**
 
 
 
