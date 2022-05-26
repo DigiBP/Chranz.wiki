@@ -23,19 +23,21 @@ It is also important to develop the platform further in order to remain competit
 
 # AS-IS Process  
 
-Nevertheless, the process is still unstructured and not very innovative itself. The ideas and inputs come unstructured by mail from employees or suppliers. The innovation manager and reviews the request. There are no clearly defined rules and the decisions are often subjective as to whether or not to pursue a topic. In case of a rejection, the request is informed. However, if the request is reviewed more deeply, an assignment is made to a business analyst. This analyst then performs a more in-depth analysis to determine whether the idea is fundamentally feasible. The decision is then communicated back to the Innovation Manager. An e-mail is also sent to the client if the idea is not pursued further. If the innovation can be implemented in the existing platform, the Innovation Manager takes it to the Innovation Board. Here a board decides whether the platform is also willing to pay for this idea or not. After the decision, the submitter is informed about the final status. If the answer is positive, the project is put on the roadmap to plan the implementation. Current version of non-digitalizedAS-IS process is shown on image below. A more detailed view of the process can be found also at the following link [AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png)
+Even the process goes about innovation, the process is unstructured and not very innovative itself. The ideas and inputs come unstructured by mail from employees or suppliers. The innovation manager and reviews the request. There are no clearly defined rules and the decisions are often subjective as to whether or not to pursue a topic. In case of a rejection, the request is informed. However, if the request is reviewed more deeply, an assignment is made to a business analyst. This analyst then performs a more in-depth analysis to determine whether the idea is fundamentally feasible. The decision is then communicated back to the Innovation Manager. An e-mail is also sent to the client if the idea is not pursued further. If the innovation can be implemented in the existing platform, the Innovation Manager takes it to the Innovation Board. Here a board decides whether the platform is also willing to pay for this idea or not. After the decision, the submitter is informed about the final status. If the answer is positive, the project is put on the roadmap to plan the implementation. Current version of non-digitalizedAS-IS process is shown on image below. A more detailed view of the process can be found also at the following link [AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png)
 
 ![AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png)
 
- __**short description of the img goes here?**__
+ __**short description of the img goes here?  -- in the text above you reference already to the picture. do you need more?**__
 
 ## Issues: 
+
+At the moment the innovation process brings some problems. Below they are listed and was considered for the process redesign:
 
 Quality of request 
 
 * Unstructured by E-Mail with bad information content 
 
-* Must-information are often not covered 
+* Must-information are often not published and not covered in the request
 
 Innovation ideas are listed on a PowerPoint 
 
@@ -47,9 +49,9 @@ Unclear where the request is
 
 * For the manager in Chranz AG sometimes it is not always clear which request are open and where they are 
 
-* No clear rule for decision 
+No clear rule for decision 
 
-Innovation Manager and Business Analyst decided more on the feeling than on clear rules 
+* Innovation Manager and Business Analyst decided more on the feeling than on clear rules 
 
 
 To sum it up, due to the high level of manual activities, the process has a high potential for errors and is not very transparent. 
@@ -124,6 +126,17 @@ GIFs go here
 From every step
 
 # Conclusion
+With the redesign a large part could be automated and the satisfaction internally as well as with the submitters could be increased.
+Especially the automatic sending of e-mails with intermediate information could increase the satisfaction of the submitter. 
+
+The newly clearly defined rules do not only help internally with the decision. Thanks to them, the rejections can be better justified and are more comprehensible for the submitters. The decision table with the relevant topics is discussed with all customers in January and adjusted if necessary. 
+
+Thanks to the overview in Camunda, it is always clearly visible at which point the request stands and thanks to the order placement via Camunda, the e-mail flood could be reduced a bit. It is also ensured that no request is forgotten anymore.
+
+Basically, the problem points could be eliminated and satisfaction increased. Only the overall processing time could not be improved. However, this is difficult to achieve because the Innovation Board only meets a few times a year and makes the final decision on an introduction. On the other hand, the processing time of the employees could be reduced. 
+
+The next step will be to revise the intranet page for innovation. The form and chatbot can be launched from there. In addition, the rules for accepting or rejecting ideas will be presented transparently. An up-to-date list of topics in progress will also be published. This should further inspire employees to send in their ideas and continue to grow as a community. 
+
 
 # Comparative analysis
 | AS-IS process | Description   |TO-BE process  | Description   |      Link     |
