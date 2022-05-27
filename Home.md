@@ -27,7 +27,6 @@ Even the process goes about innovation, the process is unstructured and not very
 
 ![AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png)
 
- __**short description of the img goes here?  -- in the text above you reference already to the picture. do you need more?**__
 
 ## Issues: 
 
