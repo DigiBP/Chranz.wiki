@@ -63,9 +63,6 @@ The new digitalized process is shown on the following Figure.
 ![to-be process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)
 
 
-
-**MORE DETAILED DESCRIPTION? Like step by step**
-
 # Comparative analysis
 
 Below a comparison of all steps of the process betweem AS-IS and TO-BE is made to show explicit which task could be improved and which are still done by an employee.
