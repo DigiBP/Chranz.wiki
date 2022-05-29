@@ -85,30 +85,37 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_roadmap.PNG)  | As soon the topic is accepted it has to be put on the project roadmap.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_roadmap.PNG)  | this step is done still manually as the roadmap is planned in a separate tool with an interface.  | Content Cell  |
 
  
-### DigiStep 1
+### Digitalization Step 1
 
 The process starts with a google form filled out by a submitter.
 ![Google Form 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google_form_01.png)
 ![Google Form 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google_form_02.png)
-2.	The data then is stored in the customer database by submitting the application form 
 
-**(add screenshot of the Google Sheet - should we enter some "real" data there because now we have always the same test row) **
+**Or with Chatbot EDIT**
 
-3.	Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically. 
+The data then is stored in the customer database by submitting the application form 
+
+**(add screenshot of the Google Sheet - should we enter some real data there because now we have always the same test row) **
+
+Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically. 
  
-<br>(add scenario screenshot showing some context) plus screenshot from Camunda also with visible namings **
+![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_dialog_flow.png)
+Start event with Dialogflow https://eu1.make.com/29939/scenarios/276874/edit
+![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_forms.png)
+Start event with Google Forms https://eu1.make.com/29939/scenarios/260850/edit
 
-4. ![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_dialog_flow.png)
-xxx https://eu1.make.com/29939/scenarios/276874/edit
-5. ![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_forms.png)
-xxx https://eu1.make.com/29939/scenarios/260850/edit
-6. ![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
-xxx https://eu1.make.com/29939/scenarios/265342/edit
-7. ![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
-xxx https://eu1.make.com/29939/scenarios/260803/edit
-![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20confirmation.png)
-![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20update.png)
-![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20rejection.png)
+### Digitalization Step 2
+
+![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
+Text classification with Uclassify https://eu1.make.com/29939/scenarios/265342/edit
+### Digitalization Step 3
+
+![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
+After submitting the form a confirmation email is send automatically  https://eu1.make.com/29939/scenarios/260803/edit
+
+Confirmation email![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20confirmation.png)
+Email to inform submitter about status of his/her idea update![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20update.png)
+Email to inform submitter about rejection of his/her idea![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20rejection.png)
 
 
 Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
