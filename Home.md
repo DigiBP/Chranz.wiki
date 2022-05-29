@@ -110,12 +110,14 @@ After submitting the form a confirmation email is send automatically  https://eu
 Confirmation email![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20confirmation.png)
 
 
-### Digitalization Step 2
+### Step 2
 
 ![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
 Text classification with Uclassify https://eu1.make.com/29939/scenarios/265342/edit
 
-### Digitalization Step 3
+### Step 3
+
+**Emails go to another place!!!**
 
 Email to inform submitter about status of his/her idea update![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20update.png)
 Email to inform submitter about rejection of his/her idea![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20rejection.png)
