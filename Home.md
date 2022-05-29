@@ -71,9 +71,9 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ![as-is start](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_start.PNG)  | The submitter send an manual e-mail to the innovation Manager who has to confirm the receipt manually. The quality of the request is often insufficient, as no clear rules are set and no template exist. | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_start.PNG)| With the new process an idea has to be submitted by a form. All necessary information are submitted. Additional to that the submitter gets an automated e-mail with the confirmation of receipt.  | [Step 1](https://github.com/DigiBP/Chranz/wiki#step-1)  | 
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_check_idea.PNG)  | The innovation Manager checks the request manually, if he needs more information he get in touch with the submitter. After checking the request it was decided manually if the topic will get a deeper analysis or not.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_check_idea.PNG) ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_uclassify.PNG)| This task was not automatised as the team think each request is worth to be checked manually. If necessary the innovation Manager can change the information before it get automated classified to a topic from the system   | [Step 2](https://github.com/DigiBP/Chranz/wiki#step-2)  |
-| -  | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_relevance.PNG)| According to fixed rules the topic will be classified as relevant or not  | Content Cell  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_1.PNG)  | If the topic is not relevant an information email with reject reason was sent to the requester  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_1.PNG)  | This step is now automatised and the e-mail is sent from the system  | Content Cell  |
-| - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_1.PNG)| In difference to the As-Is process the submitter gets informed that the topic gets a deeper analysis from the Business Analyst  | Content Cell  |
+| -  | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_relevance.PNG)| According to fixed rules the topic will be classified as relevant or not  | WHAT WILL BE HERE?  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_1.PNG)  | If the topic is not relevant an information email with reject reason was sent to the requester  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_1.PNG)  | This step is now automatised and the e-mail is sent from the system  | [Step 3](https://github.com/DigiBP/Chranz/wiki#step-3)  |
+| - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_1.PNG)| In difference to the As-Is process the submitter gets informed that the topic gets a deeper analysis from the Business Analyst  | [Step 4](https://github.com/DigiBP/Chranz/wiki#step-4)  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward.PNG)  | Before updating the process the Business Analyst was informed by the innovation Manager oral or by e-mail.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_forward.PNG)  | With the new process the order is directly placed in camunda to the correct Business Analyst according to the decision table.   | Content Cell  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_feasibility.PNG)  | in the as-is process the Business Analyst evaluates the topic and decided directly if the topic goes to the innovation board or is rejected.  |  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility.PNG)![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility%20check.PNG)  | the evaluation is still a manual task with the business analyst but now he can select different criteria. According to them the decision table accept or reject the request. | Content Cell  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.1.PNG)  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.2.PNG)| if the topic is rejected the business analyst informs the innovation manager who has to send an e-mail manual.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_2.PNG) | after changing the process the e-mail is sent automatically and the innovation manager does not need to be involved  |  Content Cell  |
@@ -118,11 +118,12 @@ Text classification with Uclassify https://eu1.make.com/29939/scenarios/265342/e
 
 ### Step 3
 
-**Emails go to another place!!!**
+![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20rejection.png)
+Email to inform submitter about rejection of his/her idea
 
-Email to inform submitter about status of his/her idea update![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20update.png)
-Email to inform submitter about rejection of his/her idea![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20rejection.png)
-
+### Step 4
+![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20update.png)
+Email to inform submitter about status of his/her idea update
 
 **!!!!!!!!!!!Anja, I like the text below i just don't understand where do we need to put it - leave it here or move at the beginning of the sub chapter ?**
 
