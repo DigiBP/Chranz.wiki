@@ -88,36 +88,40 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 
 ### Step 1
 
-The process starts with a Google form filled in by a submitter on the Webpage or by a conversation with the Dialogflow chatbot offered as a second option for the submitter. 
+The process starts with a Google Form filled out by a submitter or by a conversation with the Dialogflow Chatbot offered as two available options for the submitter on the Webpage (https://sites.google.com/view/chranz-idea-submission). 
 
-![Google Form 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google_form_01.png)
-![Google Form 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google_form_02.png)
-
+**NEW SCREENSHOTS OF THE WEBPAGE!!!!!!!**
 
 The data then is stored in the customer database by submitting the application form 
 
-**(add screenshot of the Google Sheet - should we enter some real data there because now we have always the same test row) **
+**add screenshot of the Google Sheet!!!!!!**
 
 Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically. 
  
 ![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_dialog_flow.png)
 Start event with Dialogflow https://eu1.make.com/29939/scenarios/276874/edit
+
 ![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_forms.png)
 Start event with Google Forms https://eu1.make.com/29939/scenarios/260850/edit
-
-### Digitalization Step 2
-
-![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
-Text classification with Uclassify https://eu1.make.com/29939/scenarios/265342/edit
-### Digitalization Step 3
 
 ![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
 After submitting the form a confirmation email is send automatically  https://eu1.make.com/29939/scenarios/260803/edit
 
 Confirmation email![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20confirmation.png)
+
+
+### Digitalization Step 2
+
+![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
+Text classification with Uclassify https://eu1.make.com/29939/scenarios/265342/edit
+
+### Digitalization Step 3
+
 Email to inform submitter about status of his/her idea update![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20update.png)
 Email to inform submitter about rejection of his/her idea![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20rejection.png)
 
+
+**!!!!!!!!!!!Anja, I like the text below i just don't understand where do we need to put it - leave it here or move at the beginning of the sub chapter ?**
 
 Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
 
