@@ -85,7 +85,9 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_roadmap.PNG)  | As soon the topic is accepted it has to be put on the project roadmap.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_roadmap.PNG)  | this step is done still manually as the roadmap is planned in a separate tool with an interface.  | Content Cell  |
 
  
-1.	The process starts with a google form filled out by a submitter.
+### DigiStep 1
+
+The process starts with a google form filled out by a submitter.
 ![Google Form 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google_form_01.png)
 ![Google Form 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google_form_02.png)
 2.	The data then is stored in the customer database by submitting the application form 
@@ -97,16 +99,16 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 <br>(add scenario screenshot showing some context) plus screenshot from Camunda also with visible namings **
 
 4. ![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_dialog_flow.png)
+xxx https://eu1.make.com/29939/scenarios/276874/edit
 5. ![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_forms.png)
+xxx https://eu1.make.com/29939/scenarios/260850/edit
 6. ![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
+xxx https://eu1.make.com/29939/scenarios/265342/edit
 7. ![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
-
-<br>
-
-**screenshots of emails (i've tried with imgs email_for_submitter and email_for_submitter_rejection - but i can't manage to change the size so it's huge...will try more)**
-
-
-7. **next step and several screenshots**
+xxx https://eu1.make.com/29939/scenarios/260803/edit
+![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20confirmation.png)
+![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20update.png)
+![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20rejection.png)
 
 
 Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
