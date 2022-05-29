@@ -82,7 +82,7 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_innoboard.PNG)  | the innovation manager prepare the slides with the necessary information that the topic can be discusses in the innovation board for a final decision.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_innoboard.PNG)  | this step didn't changed. the task is includes the same manual steps  | Content Cell  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_3.PNG)  | as before if the topic is declined the innovation manager inform manually the submitter  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_3.PNG)  | the system takes as well the automated information.  | Content Cell  |
 |![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_accepted.PNG)  | if the topic is accepted, it is the first time that the submitter gets informed about the status. this is done by manually.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_confirm_3.PNG)  | The last e-mail for the confirmation of the idea is sent by the system too.  | Content Cell  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_roadmap.PNG)  | As soon the topic is accepted it has to be put on the project roadmap.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_roadmap.PNG)  | this step ist done still manually as the roadmap is planned in a seperate tool with an interface.  | Content Cell  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_roadmap.PNG)  | As soon the topic is accepted it has to be put on the project roadmap.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_roadmap.PNG)  | this step is done still manually as the roadmap is planned in a separate tool with an interface.  | Content Cell  |
 
  
 1.	The process starts with a google form filled out by a submitter.
@@ -91,19 +91,20 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 2.	The data then is stored in the customer database by submitting the application form **(add screenshot of the Google Sheet - should we enter some "real" data there because now we have always the same test row) **
 3.	Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically.  
 <br>(add scenario screenshot showing some context) plus screenshot from Camunda also with visible namings **
-<br>
+
 4. ![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_dialog_flow.png)
 5. ![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_forms.png)
 6. ![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
 7. ![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
 
 <br>
+
 **screenshots of emails (i've tried with imgs email_for_submitter and email_for_submitter_rejection - but i can't manage to change the size so it's huge...will try more)**
-<br>
+
 
 7. **next step and several screenshots**
 
-<br>
+
 Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
 
 To facilitate the work of the Innovation Manager, the request is checked immediately after receipt and automatically assigned to a topic using text mining. However, the Innovation Manager still has the possibility to intervene and eliminate any ambiguities in the request.  
