@@ -84,14 +84,15 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 |![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_accepted.PNG)  | if the topic is accepted, it is the first time that the submitter gets informed about the status. this is done by manually.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_confirm_3.PNG)  | The last e-mail for the confirmation of the idea is sent by the system too.  | Content Cell  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_roadmap.PNG)  | As soon the topic is accepted it has to be put on the project roadmap.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_roadmap.PNG)  | this step is done still manually as the roadmap is planned in a separate tool with an interface.  | Content Cell  |
 
- 
-### Digitalization Step 1
+##Digitalization steps 
 
-The process starts with a google form filled out by a submitter.
+### Step 1
+
+The process starts with a Google form filled in by a submitter on the Webpage or by a conversation with the Dialogflow chatbot offered as a second option for the submitter. 
+
 ![Google Form 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google_form_01.png)
 ![Google Form 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google_form_02.png)
 
-**Or with Chatbot EDIT**
 
 The data then is stored in the customer database by submitting the application form 
 
