@@ -65,20 +65,20 @@ The new digitalized process is shown on the following Figure.
 
 # Comparative analysis
 
-Below a comparison of all steps of the process betweem AS-IS and TO-BE is made to show explicit which task could be improved and which are still done by an employee.
+Below a comparison of all steps of the process between AS-IS and TO-BE is made to show explicit which task could be improved and which are still done by an employee.
 
 | AS-IS process | Description   |TO-BE process  | Description   |      Link     |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ![as-is start](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_start.PNG)  | The submitter send an manual e-mail to the innovation Manager who has to confirm the receipt manually. The quality of the request is often insufficient, as no clear rules are set and no template exist. | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_start.PNG)| With the new process an idea has to be submitted by a form. All necessary information are submitted. Additional to that the submitter gets an automated e-mail with the confirmation of receipt.  | Content Cell  | 
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_check_idea.PNG)  | The innovation Manager checks the request manually, if he needs more information he get in touch with the submitter. After checking the request it was decided manually if the topic will get a deeper analysis or not.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_check_idea.PNG) ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_uclassify.PNG)| This task was not automatised as the team think each request is worth to be checked manually. If necessary the innovation Manager can change the information before it get automated classified to a topic from the system   | Content Cell  |
 | -  | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_relevance.PNG)| According to fixed rules the topic will be classified as relevant or not  | Content Cell  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_1.PNG)  | If the topic is not relevant an informationmail with reject reason was sent to the requester  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_1.PNG)  | This step is now automatised and the e-mail is sent from the system  | Content Cell  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_1.PNG)  | If the topic is not relevant an information email with reject reason was sent to the requester  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_1.PNG)  | This step is now automatised and the e-mail is sent from the system  | Content Cell  |
 | - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_1.PNG)| In difference to the As-Is process the submitter gets informed that the topic gets a deeper analysis from the Business Analyst  | Content Cell  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward.PNG)  | Before updating the process the Business Analyst was informed by the innovation Manager oral or by e-mail.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_forward.PNG)  | With the new process the order is directly placed in camunda to the correct Business Analyst according to the decision table.   | Content Cell  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_feasibility.PNG)  | in the as-is process the Business Analyst evaluats the topic and decided directly if the topic goes to the innovation board or is rejected.  |  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility.PNG)![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility%20check.PNG)  | the evaluation is still a manual task with the business analyst but now he can selct different criteria. According to them the decision table accept or reject the request. | Content Cell  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_feasibility.PNG)  | in the as-is process the Business Analyst evaluates the topic and decided directly if the topic goes to the innovation board or is rejected.  |  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility.PNG)![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility%20check.PNG)  | the evaluation is still a manual task with the business analyst but now he can select different criteria. According to them the decision table accept or reject the request. | Content Cell  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.1.PNG)  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.2.PNG)| if the topic is rejected the business analyst informs the innovation manager who has to send an e-mail manual.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_2.PNG) | after changing the process the e-mail is sent automatically and the innovation manager does not need to be involved  |  Content Cell  |
-| - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_2.PNG)| like usual in the new proces the submitter gets informed about the forwarding to the next stage.  | Content Cell  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward_im.PNG)  | to make sure that the idea will be discussed the innovation manager needs to be informed manually  | -  | with the workflow process the innovation manager get the task autmatically.  | Content Cell  |
+| - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_2.PNG)| like usual in the new process the submitter gets informed about the forwarding to the next stage.  | Content Cell  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward_im.PNG)  | to make sure that the idea will be discussed the innovation manager needs to be informed manually  | -  | with the workflow process the innovation manager get the task automatically.  | Content Cell  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_innoboard.PNG)  | the innovation manager prepare the slides with the necessary information that the topic can be discusses in the innovation board for a final decision.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_innoboard.PNG)  | this step didn't changed. the task is includes the same manual steps  | Content Cell  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_3.PNG)  | as before if the topic is declined the innovation manager inform manually the submitter  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_3.PNG)  | the system takes as well the automated information.  | Content Cell  |
 |![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_accepted.PNG)  | if the topic is accepted, it is the first time that the submitter gets informed about the status. this is done by manually.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_confirm_3.PNG)  | The last e-mail for the confirmation of the idea is sent by the system too.  | Content Cell  |
@@ -89,19 +89,21 @@ Below a comparison of all steps of the process betweem AS-IS and TO-BE is made t
 ![Google Form 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google_form_01.png)
 ![Google Form 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Google_form_02.png)
 2.	The data then is stored in the customer database by submitting the application form **(add screenshot of the Google Sheet - should we enter some "real" data there because now we have always the same test row) **
-3.	Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically.  (add scenario screenshot showing some context) plus screenshot from Camunda also with visible namings **
+3.	Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically.  
+<br>(add scenario screenshot showing some context) plus screenshot from Camunda also with visible namings **
+<br>
 4. ![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_dialog_flow.png)
 5. ![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_forms.png)
+6. ![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
+7. ![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
 
-![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
-6.	![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
-
-screenshots of emails (i've tried with imgs email_for_submitter and email_for_submitter_rejection - but i can't manage to change the size so it's huge...will try more)
-
+<br>
+**screenshots of emails (i've tried with imgs email_for_submitter and email_for_submitter_rejection - but i can't manage to change the size so it's huge...will try more)**
+<br>
 
 7. **next step and several screenshots**
 
-
+<br>
 Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
 
 To facilitate the work of the Innovation Manager, the request is checked immediately after receipt and automatically assigned to a topic using text mining. However, the Innovation Manager still has the possibility to intervene and eliminate any ambiguities in the request.  
