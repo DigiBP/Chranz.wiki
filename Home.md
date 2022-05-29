@@ -88,7 +88,7 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 
 ### Step 1
 
-The process starts with a Google Form filled out by a submitter or by a conversation with the Dialogflow Chatbot offered as two available options for the submitter on the Webpage (https://sites.google.com/view/chranz-idea-submission). 
+The process starts with a Google Form filled out by a submitter or by a conversation with the Dialogflow Chatbot offered as two available options for the submitter on the [Webpage](https://sites.google.com/view/chranz-idea-submission). 
 
 **NEW SCREENSHOTS OF THE WEBPAGE!!!!!!!**
 
