@@ -79,10 +79,10 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 | - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_1.PNG)| In difference to the As-Is process the submitter gets informed that the topic gets a deeper analysis from the Business Analyst.  | [Step 4](https://github.com/DigiBP/Chranz/wiki#step-4)  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward.PNG)  | Before updating the process the Business Analyst was informed by the innovation Manager oral or by e-mail.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_forward.PNG)  | With the new process the order is directly placed in camunda to the correct Business Analyst according to the decision table.   | [Decision 2](https://github.com/DigiBP/Chranz/wiki#decision-table-2)  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_feasibility.PNG)  | In the as-is process the Business Analyst evaluates the topic and decided directly if the topic goes to the innovation board or is rejected.  |  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility.PNG)![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility%20check.PNG)  | The evaluation is still a manual task with the business analyst but now he can select different criteria. According to them the decision table accept or reject the request. | [Decision 3](https://github.com/DigiBP/Chranz/wiki#decision-table-3)  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.1.PNG)  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.2.PNG)| If the topic is rejected the business analyst informs the innovation manager who has to send an e-mail manual.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_2.PNG) | After changing the process the e-mail is sent automatically when the idea isn't feasible and the innovation manager does not need to be involved.  |  Content Cell  |
-| - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_2.PNG)| Like usual in the new process the submitter gets informed about the forwarding to the next stage.  | [Step 5](https://github.com/DigiBP/Chranz/wiki#step-5)  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.1.PNG)  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.2.PNG)| If the topic is rejected the business analyst informs the innovation manager who has to send an e-mail manual.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_2.PNG) | After changing the process the e-mail is sent automatically when the idea isn't feasible and the innovation manager does not need to be involved.  |  [Step 5](https://github.com/DigiBP/Chranz/wiki#step-5)  |
+| - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_2.PNG)| Like usual in the new process the submitter gets informed about the forwarding to the next stage.  | [Step 6](https://github.com/DigiBP/Chranz/wiki#step-6)  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward_im.PNG)  | To make sure that the idea will be discussed the innovation manager needs to be informed manually.  | -  | With the workflow process the innovation manager get the task automatically.  | - |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_innoboard.PNG)  | The innovation manager prepare the slides with the necessary information that the topic can be discusses in the innovation board for a final decision.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_innoboard.PNG)  | This step didn't changed. The task is includes the same manual steps.  | [Step 6](https://github.com/DigiBP/Chranz/wiki#step-6) |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_innoboard.PNG)  | The innovation manager prepare the slides with the necessary information that the topic can be discusses in the innovation board for a final decision.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_innoboard.PNG)  | This step didn't changed. The task is includes the same manual steps.  | - |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_3.PNG)  | As before if the topic is declined the innovation manager inform manually the submitter.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_3.PNG)  | The system takes as well the automated information.  | [Step 7](https://github.com/DigiBP/Chranz/wiki#step-)  |
 |![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_accepted.PNG)  | If the topic is accepted, it is the first time that the submitter gets informed about the status. This is done by manually.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_confirm_3.PNG)  | The last e-mail for the confirmation of the idea is sent by the system too.  | [Step 8](https://github.com/DigiBP/Chranz/wiki#step-8)  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_roadmap.PNG)  | As soon the topic is accepted it has to be put on the project roadmap.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_roadmap.PNG)  | This step is done still manually as the roadmap is planned in a separate tool with an interface.  | -  |
@@ -122,23 +122,23 @@ Text classification with Uclassify https://eu1.make.com/29939/scenarios/265342/e
 ### Step 3
 
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20rejection.png)
-Email to inform submitter about rejection of his/her idea
+Email to inform after topci evaluation submitter about rejection of his/her idea
 
 ### Step 4
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20update.png)
-Email to inform submitter about status of his/her idea update
+Email to inform submitter about forwarding to business analyst of his/her idea update
 
 ### Step 5
 ![](xxxxxxxxxxxx)
-Email to inform submitter about rejection of his/her idea
+Email to inform submitter after evaluation about rejection of his/her idea
 
 ### Step 6
 ![](xxxxxxxxxxxxx)
-Email to inform submitter about status of his/her idea update
+Email to inform submitter about forwarding to innovation board of his/her idea update
 
 ### Step 7
 ![](xxxxxxxxxxxx)
-Email to inform submitter about rejection of his/her idea
+Email to inform submitter after innovation board about rejection of his/her idea
 
 ### Step 8
 ![](xxxxxxxxxxxxx)
