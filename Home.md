@@ -129,6 +129,7 @@ Email to inform submitter about rejection of his/her idea
 Email to inform submitter about status of his/her idea update
 
 **!!!!!!!!!!!Anja, I like the text below i just don't understand where do we need to put it - leave it here or move at the beginning of the sub chapter ?**
+## Improvements
 
 Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
 
