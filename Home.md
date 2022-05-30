@@ -141,6 +141,7 @@ At the end, the Innovation Board is again informed by mail and, if the decision 
 
 
 # Decision Table
+---->>>> SHOULD WE PUT THE DMN TABLE WITHIN THE DIGITALISATION STEP?<<<<-------
 ### Decision Table 1
 Below all decision tables which are implemented in the process are listed and explained.
 The first decision is made in the beginning of the process. This table will be updated once a year in the managment board after a strategic discussion. For example it was decided that only topics which are established in Switzerland are checked more in detail. The platform does not want to devote an above-average amount of resources to a pilot project. Additional to that some topics are more interesting than others. A reason could be, that in the past several ideas were already declined or the topic does not map with the strategy. 
