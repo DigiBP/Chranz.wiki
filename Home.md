@@ -3,6 +3,9 @@
 [![License](http://img.shields.io/:license-apache-blue.svg)](http://www.apache.org/licenses/LICENSE-2.0.html)
 [![Deploy to Heroku](https://img.shields.io/badge/deploy%20to-Heroku-6762a6.svg?longCache=true)](https://heroku.com/deploy)
 
+
+(https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Chranz_logo_2.png)
+
 This page is used to document the results of a group projects at the module “Digitalization of Business Processes” which is a part of the master’s program in Business Information Systems at the University of Applied Science Northern Switzerland (FHNW). The goal of this project is to identify a process within a selected organization that requires improvements and develop a solution for its digitalization.
 
 Authors: <br>
@@ -59,7 +62,7 @@ To sum it up, due to the high level of manual activities, the process has a high
 
 To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)  
 
-The new digitalized process is shown on the following Figure.
+The new digitalized process is shown on the following Figure:
 ![to-be process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)
 
 
