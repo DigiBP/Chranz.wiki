@@ -141,13 +141,15 @@ At the end, the Innovation Board is again informed by mail and, if the decision 
 
 
 # Decision Table
-
+### Decision Table 1
 Below all decision tables which are implemented in the process are listed and explained.
 The first decision is made in the beginning of the process. This table will be updated once a year in the managment board after a strategic discussion. For example it was decided that only topics which are established in Switzerland are checked more in detail. The platform does not want to devote an above-average amount of resources to a pilot project. Additional to that some topics are more interesting than others. A reason could be, that in the past several ideas were already declined or the topic does not map with the strategy. 
+### Decision Table 2
 ![DMN_topic_relevance](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_relevance.png)
 To automate the process the following decision table shows which business analyst takes responsible for which topic. All topics have a specialist even if the topic is not relevant at the moment. If a change in the first table is made the second decision table is still working.
 ![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
-the last table is relevant for the deeper analysis. according to this table the business analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request
+### Decision Table 3
+The last table is relevant for the deeper analysis. according to this table the business analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request.
 ![DMN_topic_forwarding](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_forwarding.png)
 
 
@@ -166,9 +168,7 @@ Thanks to the overview in Camunda, it is always clearly visible at which point t
 
 Basically, the problem points could be eliminated and satisfaction increased. Only the overall processing time could not be improved. However, this is difficult to achieve because the Innovation Board only meets a few times a year and makes the final decision on an introduction. On the other hand, the processing time of the employees could be reduced. 
 
-The next step will be to revise the intranet page for innovation. The form and chatbot can be launched from there. In addition, the rules for accepting or rejecting ideas will be presented transparently. An up-to-date list of topics in progress will also be published. This should further inspire employees to send in their ideas and continue to grow as a community. 
-
-Additional to improve the innovation process the proof of concept could successfully completed. This allows further optimisation in other processes like Roadmap planning or Change Request. If this happen those process can be connected to each other.
+The proof of concept could successfully completed with the digitalisation of the innovation process. This allows further optimisation in other processes like Roadmap planning or Change Request. If this happen those process can be connected to each other.
 
 **Positive**
 
