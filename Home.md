@@ -93,22 +93,23 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 
 The process starts with a Google Form filled out by a submitter or by a conversation with the Dialogflow Chatbot offered as two available options for the submitter on the [Webpage](https://sites.google.com/view/chranz-idea-submission). 
 
-**NEW SCREENSHOTS OF THE WEBPAGE!!!!!!!**
+![Website Chranz AG](LINK TO PICTURE OF WEBSITE)  --->>>>>>>>>NEW SCREENSHOTS OF THE WEBPAGE!!!!!!!
 
 The data then is stored in the customer database by submitting the application form 
 
-**add screenshot of the Google Sheet!!!!!!**
+![Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/form.png)
+
 
 Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically. 
  
 ![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_dialog_flow.png)
-Start event with Dialogflow https://eu1.make.com/29939/scenarios/276874/edit
+[Start event with Dialogflow]https://eu1.make.com/29939/scenarios/276874/edit
 
 ![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_forms.png)
-Start event with Google Forms https://eu1.make.com/29939/scenarios/260850/edit
+[Start event with Google Forms]https://eu1.make.com/29939/scenarios/260850/edit
 
 ![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
-After submitting the form a confirmation email is send automatically  https://eu1.make.com/29939/scenarios/260803/edit
+[After submitting the form a confirmation email is send automatically]https://eu1.make.com/29939/scenarios/260803/edit
 
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20confirmation.png)
 Confirmation email for submitter
@@ -117,7 +118,7 @@ Confirmation email for submitter
 ### Step 2
 
 ![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
-Text classification with Uclassify https://eu1.make.com/29939/scenarios/265342/edit
+[Text classification with Uclassify] https://eu1.make.com/29939/scenarios/265342/edit
 
 ### Step 3
 
@@ -144,6 +145,20 @@ Email to inform submitter after innovation board about rejection of his/her idea
 ![](xxxxxxxxxxxxx)
 Email to inform submitter about acceptance of his/her idea 
 
+# Decision Table
+---->>>> SHOULD WE PUT THE DMN TABLE WITHIN THE DIGITALISATION STEP?<<<<-------
+### Decision Table 1
+Below all decision tables which are implemented in the process are listed and explained.
+The first decision is made in the beginning of the process. This table will be updated once a year in the managment board after a strategic discussion. For example it was decided that only topics which are established in Switzerland are checked more in detail. The platform does not want to devote an above-average amount of resources to a pilot project. Additional to that some topics are more interesting than others. A reason could be, that in the past several ideas were already declined or the topic does not map with the strategy. 
+### Decision Table 2
+![DMN_topic_relevance](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_relevance.png)
+To automate the process the following decision table shows which business analyst takes responsible for which topic. All topics have a specialist even if the topic is not relevant at the moment. If a change in the first table is made the second decision table is still working.
+![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
+### Decision Table 3
+The last table is relevant for the deeper analysis. according to this table the business analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request.
+![DMN_topic_forwarding](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_forwarding.png)
+
+
 
 **!!!!!!!!!!!Anja, I like the text below i just don't understand where do we need to put it - leave it here or move at the beginning of the sub chapter ?** ----->>>>>>>>>>>> CALL IT IMPROVEMVENTS????
 ## Improvements
@@ -161,18 +176,6 @@ Also after the decision about the feasibility will be informed automatically aga
 At the end, the Innovation Board is again informed by mail and, if the decision is positive, the innovation is placed on the roadmap.  
 
 
-# Decision Table
----->>>> SHOULD WE PUT THE DMN TABLE WITHIN THE DIGITALISATION STEP?<<<<-------
-### Decision Table 1
-Below all decision tables which are implemented in the process are listed and explained.
-The first decision is made in the beginning of the process. This table will be updated once a year in the managment board after a strategic discussion. For example it was decided that only topics which are established in Switzerland are checked more in detail. The platform does not want to devote an above-average amount of resources to a pilot project. Additional to that some topics are more interesting than others. A reason could be, that in the past several ideas were already declined or the topic does not map with the strategy. 
-### Decision Table 2
-![DMN_topic_relevance](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_relevance.png)
-To automate the process the following decision table shows which business analyst takes responsible for which topic. All topics have a specialist even if the topic is not relevant at the moment. If a change in the first table is made the second decision table is still working.
-![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
-### Decision Table 3
-The last table is relevant for the deeper analysis. according to this table the business analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request.
-![DMN_topic_forwarding](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_forwarding.png)
 
 
 
