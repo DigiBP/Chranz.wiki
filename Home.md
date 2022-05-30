@@ -79,7 +79,7 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 | - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_1.PNG)| In difference to the As-Is process the submitter gets informed that the topic gets a deeper analysis from the Business Analyst.  | [Step 4](https://github.com/DigiBP/Chranz/wiki#step-4)  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward.PNG)  | Before updating the process the Business Analyst was informed by the innovation Manager oral or by e-mail.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_forward.PNG)  | With the new process the order is directly placed in camunda to the correct Business Analyst according to the decision table.   | [DMN2](https://github.com/DigiBP/Chranz/wiki#decision-table-2)  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_feasibility.PNG)  | In the as-is process the Business Analyst evaluates the topic and decided directly if the topic goes to the innovation board or is rejected.  |  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility.PNG)![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility%20check.PNG)  | The evaluation is still a manual task with the business analyst but now he can select different criteria. According to them the decision table accept or reject the request. | [DMN3](https://github.com/DigiBP/Chranz/wiki#decision-table-3)  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.1.PNG)  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.2.PNG)| If the topic is rejected the business analyst informs the innovation manager who has to send an e-mail manual.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_2.PNG) | After changing the process the e-mail is sent automatically and the innovation manager does not need to be involved.  |  Content Cell  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.1.PNG)  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.2.PNG)| If the topic is rejected the business analyst informs the innovation manager who has to send an e-mail manual.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_2.PNG) | After changing the process the e-mail is sent automatically when the idea isn't feasible and the innovation manager does not need to be involved.  |  Content Cell  |
 | - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_2.PNG)| Like usual in the new process the submitter gets informed about the forwarding to the next stage.  | Content Cell  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward_im.PNG)  | To make sure that the idea will be discussed the innovation manager needs to be informed manually.  | -  | With the workflow process the innovation manager get the task automatically.  | Content Cell  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_innoboard.PNG)  | The innovation manager prepare the slides with the necessary information that the topic can be discusses in the innovation board for a final decision.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_innoboard.PNG)  | This step didn't changed. The task is includes the same manual steps.  | Content Cell  |
@@ -128,7 +128,24 @@ Email to inform submitter about rejection of his/her idea
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20update.png)
 Email to inform submitter about status of his/her idea update
 
-**!!!!!!!!!!!Anja, I like the text below i just don't understand where do we need to put it - leave it here or move at the beginning of the sub chapter ?**
+### Step 5
+![](xxxxxxxxxxxx)
+Email to inform submitter about rejection of his/her idea
+
+### Step 6
+![](xxxxxxxxxxxxx)
+Email to inform submitter about status of his/her idea update
+
+### Step 7
+![](xxxxxxxxxxxx)
+Email to inform submitter about rejection of his/her idea
+
+### Step 8
+![](xxxxxxxxxxxxx)
+Email to inform submitter about acceptance of his/her idea 
+
+
+**!!!!!!!!!!!Anja, I like the text below i just don't understand where do we need to put it - leave it here or move at the beginning of the sub chapter ?** ----->>>>>>>>>>>> CALL IT IMPROVEMVENTS????
 ## Improvements
 
 Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
