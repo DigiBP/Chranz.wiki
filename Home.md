@@ -4,7 +4,7 @@
 [![Deploy to Heroku](https://img.shields.io/badge/deploy%20to-Heroku-6762a6.svg?longCache=true)](https://heroku.com/deploy)
 
 
-(https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Chranz_logo_2.png)
+![Logo Banner](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Chranz_logo_2.png)
 
 This page is used to document the results of a group projects at the module “Digitalization of Business Processes” which is a part of the master’s program in Business Information Systems at the University of Applied Science Northern Switzerland (FHNW). The goal of this project is to identify a process within a selected organization that requires improvements and develop a solution for its digitalization.
 
