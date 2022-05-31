@@ -102,16 +102,16 @@ The data then is stored in the customer database by submitting the application f
 
 Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically. 
  
-![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_dialog_flow.png)
-[Start event with Dialogflow]https://eu1.make.com/29939/scenarios/276874/edit
+![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Dialog%20Flow.PNG)
+[Start event with Dialogflow](https://eu1.make.com/29939/scenarios/276874/edit)
 
-![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_start_event_forms.png)
-[Start event with Google Forms]https://eu1.make.com/29939/scenarios/260850/edit
+![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG)
+[Start event with Google Forms](https://eu1.make.com/29939/scenarios/260850/edit)
 
-![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_send_email.png)
-[After submitting the form a confirmation email is send automatically]https://eu1.make.com/29939/scenarios/260803/edit
+![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
+[After submitting the form a confirmation email is send automatically](https://eu1.make.com/29939/scenarios/260803/edit)
 
-![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20confirmation.png)
+![Mail confirmation](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20receipt.PNG)
 Confirmation email for submitter
 
 
@@ -145,15 +145,17 @@ Email to inform submitter after innovation board about rejection of his/her idea
 ![](xxxxxxxxxxxxx)
 Email to inform submitter about acceptance of his/her idea 
 
-# Decision Table
----->>>> SHOULD WE PUT THE DMN TABLE WITHIN THE DIGITALISATION STEP?<<<<-------
-### Decision Table 1
+## Decision Table
 Below all decision tables which are implemented in the process are listed and explained.
+
+### Decision Table 1
 The first decision is made in the beginning of the process. This table will be updated once a year in the managment board after a strategic discussion. For example it was decided that only topics which are established in Switzerland are checked more in detail. The platform does not want to devote an above-average amount of resources to a pilot project. Additional to that some topics are more interesting than others. A reason could be, that in the past several ideas were already declined or the topic does not map with the strategy. 
-### Decision Table 2
 ![DMN_topic_relevance](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_relevance.png)
+
+### Decision Table 2
 To automate the process the following decision table shows which business analyst takes responsible for which topic. All topics have a specialist even if the topic is not relevant at the moment. If a change in the first table is made the second decision table is still working.
 ![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
+
 ### Decision Table 3
 The last table is relevant for the deeper analysis. according to this table the business analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request.
 ![DMN_topic_forwarding](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_forwarding.png)
@@ -171,14 +173,6 @@ The assessment by the business analyst is carried out manually. However, there a
 Also after the decision about the feasibility will be informed automatically again. If the feedback is positive, the Innovation Manager takes over again and prepares the request for the Innovation Board. The final decision is deliberately made manually, since everyone on the board should stand behind it and no investment should be made on the basis of a DMN table.  
 
 At the end, the Innovation Board is again informed by mail and, if the decision is positive, the innovation is placed on the roadmap.  
-
-
-
-
-
-# Live Presentation
-GIFs go here
-From every step
 
 # Conclusion
 With the redesign a large part could be automated and the satisfaction internally as well as with the submitters could be increased.
@@ -208,6 +202,14 @@ The proof of concept could successfully completed with the digitalisation of the
 
 * Process time could not be reduced as the Innovation Board is needed for final positive decision
 * The innovation process has no interface to the roadmap or Change Request at the moment. In this case it cannot be forwarded automated, the innovation process has the cancelled and the other process has to started manually
+
+
+
+
+# Live Presentation
+GIFs go here
+From every step
+
 
 
 
