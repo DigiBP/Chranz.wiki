@@ -109,68 +109,68 @@ Afterwards it is sent to Camunda’s engine from Integromat as a post request co
 [Link to make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260850/edit)
 
 ### Step 2
-After submitting the form a confirmation email is send automatically
-Automatisation in make:
+After submitting the form a confirmation email is send automatically<br>
+Automatisation in make:<br>
 ![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
-[Link to make Step 2](https://eu1.make.com/29939/scenarios/260803/edit)
-Mail which the submitter receives:
+[Link to make Step 2](https://eu1.make.com/29939/scenarios/260803/edit)<br>
+Mail which the submitter receives:<br>
 ![Mail confirmation](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20receipt.PNG)
 
 
 
 ### Step 3
-The topic is set from Uclassify based on the text in innovation idea.
-Automatisation in make:
-![03_Uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/03_Uclassify.PNG)
+The topic is set from Uclassify based on the text in innovation idea.<br>
+Automatisation in make:<br>
+![03_Uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/03_Uclassify.PNG)<br>
 [Link to make Step 3](https://eu1.make.com/29939/scenarios/265342/edit)
 
 ### Step 4
-If the idea doesn't fit to the topic list it will be cancelled and the submitter is informed by mail.
-Automatisation in make:
-![04_Mail rejection Topic](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/04_Mail%20rejection%20Topic.PNG)
-[Link to make Step 4](https://eu1.make.com/29939/scenarios/270941/edit)
-Mail which the submitter receives:
+If the idea doesn't fit to the topic list it will be cancelled and the submitter is informed by mail.<br>
+Automatisation in make:<br>
+![04_Mail rejection Topic](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/04_Mail%20rejection%20Topic.PNG)<br>
+[Link to make Step 4](https://eu1.make.com/29939/scenarios/270941/edit)<br>
+Mail which the submitter receives:<br>
 ![Mail rejection Topic](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20rejectionTopic.PNG)
 
 
 ### Step 5
-If the topic will be forwarded to the Business Analyst the submitter will be informed by mail. 
-Automatisation in make:
-![05_Mail forward to BA](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/05_Mail%20forward%20to%20BA.PNG)
-[Link to make Step 5](https://eu1.make.com/29939/scenarios/270953/edit)
-Mail which the submitter receives:
+If the topic will be forwarded to the Business Analyst the submitter will be informed by mail. <br>
+Automatisation in make:<br>
+![05_Mail forward to BA](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/05_Mail%20forward%20to%20BA.PNG)<br>
+[Link to make Step 5](https://eu1.make.com/29939/scenarios/270953/edit)<br>
+Mail which the submitter receives:<br>
 ![Mail forward to BA](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20forward%20to%20BA.PNG)
 
 ### Step 6
-If the topic is not feasible the submitter get a mail with the reason of rejection.
-Automatisation in make:
-![06_Mail rejection feasibility](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/06_Mail%20rejection%20feasibility.PNG)
-[Link to make Step 6](https://eu1.make.com/29939/scenarios/275146/edit)
-Mail which the submitter receives:
+If the topic is not feasible the submitter get a mail with the reason of rejection.<br>
+Automatisation in make:<br>
+![06_Mail rejection feasibility](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/06_Mail%20rejection%20feasibility.PNG)<br>
+[Link to make Step 6](https://eu1.make.com/29939/scenarios/275146/edit)<br>
+Mail which the submitter receives:<br>
 ![Mail rejection feasibility](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20rejection%20feasibility.PNG)
 
 ### Step 7
-If it's an innovation idea the submitter will be informed about forwarding to innovation Board.
-Automatisation in make:
-![07_Mail forward to IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/07_Mail%20forward%20to%20IB.PNG)
-[Link to make Step 7](https://eu1.make.com/29939/scenarios/275148/edit)
-Mail which the submitter receives:
+If it's an innovation idea the submitter will be informed about forwarding to innovation Board.<br>
+Automatisation in make:<br>
+![07_Mail forward to IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/07_Mail%20forward%20to%20IB.PNG)<br>
+[Link to make Step 7](https://eu1.make.com/29939/scenarios/275148/edit)<br>
+Mail which the submitter receives:<br>
 ![Mail forward to IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20forward%20to%20IB.PNG)
 
 ### Step 8
-If the topic is rejected by the innovation Board the submitter is informed by mail. 
-Automatisation in make:
-![08_Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/08_Mail%20rejection%20IB.PNG)
-[Link to make Step 8](https://eu1.make.com/29939/scenarios/276392/edit)
-Mail which the submitter receives:
+If the topic is rejected by the innovation Board the submitter is informed by mail. <br>
+Automatisation in make:<br>
+![08_Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/08_Mail%20rejection%20IB.PNG)<br>
+[Link to make Step 8](https://eu1.make.com/29939/scenarios/276392/edit)<br>
+Mail which the submitter receives:<br>
 ![Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20rejection%20IB.PNG)
 
 ### Step 9
-If the idea is accepted by the innovation Board the submitter is informed that the project is put on Roadmap.
-Automatisation in make:
-![09_Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/09_Mail%20confirmation%20Roadmap.PNG)
-[Link to make Step 9](https://eu1.make.com/29939/scenarios/276393/edit)
-Mail which the submitter receives:
+If the idea is accepted by the innovation Board the submitter is informed that the project is put on Roadmap.<br>
+Automatisation in make:<br>
+![09_Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/09_Mail%20confirmation%20Roadmap.PNG)<br>
+[Link to make Step 9](https://eu1.make.com/29939/scenarios/276393/edit)<br>
+Mail which the submitter receives:<br>
 ![Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20Roadmap.PNG)
 
 
