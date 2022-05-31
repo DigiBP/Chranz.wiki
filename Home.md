@@ -210,17 +210,17 @@ The last table is relevant for the deeper analysis. according to this table the 
 
 ## Improvements
 
-Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
+Newly, the requests are only accepted by means of a Google form or via a conversation with the DialogFlow chatbot. Thanks to this options, the submitter knows immediately which information has to be provided. By submitting the form or by finishing a conversation with the chatbot, automatically triggered e-mails inform the submitter about all the status of the request changes.
 
-To facilitate the work of the Innovation Manager, the request is checked immediately after receipt and automatically assigned to a topic using text mining. However, the Innovation Manager still has the possibility to intervene and eliminate any ambiguities in the request.  
+To facilitate the work of the Innovation Manager, the request is checked immediately after receipt and automatically assigned to a topic using text mining. However, the Innovation Manager still has the possibility to intervene and eliminate any ambiguities in the request.
 
-To make the process more transparent, the system then checks the request according to defined criteria and decides whether the topic must be rejected or checked in more detail. Depending on the topic, the request is forwarded to another business analyst. The client is informed of the decision by e-mail. All checks and forwarding are automated.  
+To make the process more transparent, the system then checks the request according to defined criteria and decides whether the topic must be rejected or checked in more detail. Depending on the topic, the request is forwarded to another business analyst. The client is informed of the decision by e-mail. All checks and forwarding are automated.
 
-The assessment by the business analyst is carried out manually. However, there are fixed criteria that have to be checked and thus define the decision about a further assessment.  
+The assessment by the business analyst is carried out manually. However, there are fixed criteria that have to be checked and thus define the decision about a further assessment.
 
-Also after the decision about the feasibility will be informed automatically again. If the feedback is positive, the Innovation Manager takes over again and prepares the request for the Innovation Board. The final decision is deliberately made manually, since everyone on the board should stand behind it and no investment should be made on the basis of a DMN table.  
+Also after the decision about the feasibility will be informed automatically again. If the feedback is positive, the Innovation Manager takes over again and prepares the request for the Innovation Board. The final decision is deliberately made manually, since everyone on the board should stand behind it and no investment should be made on the basis of a DMN table.
 
-At the end, the Innovation Board is again informed by mail and, if the decision is positive, the innovation is placed on the roadmap.  
+At the end, the Innovation Board is again informed by mail and, if the decision is positive, the innovation is placed on the roadmap.
 
 # Conclusion
 With the redesign a large part could be automated and the satisfaction internally as well as with the submitters could be increased.
