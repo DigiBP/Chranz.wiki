@@ -194,13 +194,19 @@ Below all decision tables which are implemented in the process are listed and ex
 The first decision is made in the beginning of the process. This table will be updated once a year in the managment board after a strategic discussion. For example it was decided that only topics which are established in Switzerland are checked more in detail. The platform does not want to devote an above-average amount of resources to a pilot project. Additional to that some topics are more interesting than others. A reason could be, that in the past several ideas were already declined or the topic does not map with the strategy. 
 ![DMN_topic_relevance](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_relevance.png)
 
+[Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
+
 ### Decision Table 2
 To automate the process the following decision table shows which business analyst takes responsible for which topic. All topics have a specialist even if the topic is not relevant at the moment. If a change in the first table is made the second decision table is still working.
 ![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
 
+[Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
+
 ### Decision Table 3
 The last table is relevant for the deeper analysis. according to this table the business analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request.
 ![DMN_topic_forwarding](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_forwarding.png)
+
+[Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ## Improvements
 
