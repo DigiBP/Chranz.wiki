@@ -118,7 +118,7 @@ Confirmation email for submitter
 ### Step 2
 
 ![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
-[Text classification with Uclassify] https://eu1.make.com/29939/scenarios/265342/edit
+[Text classification with Uclassify]https://eu1.make.com/29939/scenarios/265342/edit
 
 ### Step 3
 
