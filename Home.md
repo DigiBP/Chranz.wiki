@@ -101,17 +101,16 @@ The data then is stored in the customer database by submitting the application [
 The process can be started with [Chatbot](https://sites.google.com/view/chranz-idea-submission/chatbot) as well:<br>
 ![Chatbot](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Chatbot.PNG)<br>
 
-Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically according the rules in make. <br>
-Start in [make Step 1 with Dialog Flow](https://eu1.make.com/29939/scenarios/276874/edit)<br>with Chatbot:
+Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically according the rules in make.<br>
+Start in [make Step 1 with Dialog Flow](https://eu1.make.com/29939/scenarios/276874/edit) with Chatbot:
 ![01_Start with Dialog Flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Dialog%20Flow.PNG)<br>
 
-Start in [make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260850/edit)
-with Form:
+Start in [make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260850/edit) with Form:
 ![01_Start with Google Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG)<br>
 
 ### Step 2
 After submitting the form a confirmation email is send automatically.<br>
-Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit)<br>:<br>
+Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit):<br>
 ![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
 
 Mail which the submitter receives:<br>
@@ -127,7 +126,7 @@ Automatisation in [make Step 3](https://eu1.make.com/29939/scenarios/265342/edit
 
 ### Step 4
 If the idea doesn't fit to the topic list it will be cancelled and the submitter is informed by mail.<br>
-Automatisation in [make Step 4](https://eu1.make.com/29939/scenarios/270941/edit)<br>:<br>
+Automatisation in [make Step 4](https://eu1.make.com/29939/scenarios/270941/edit):<br>
 ![04_Mail rejection Topic](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/04_Mail%20rejection%20Topic.PNG)<br>
 
 Mail which the submitter receives:<br>
@@ -136,7 +135,7 @@ Mail which the submitter receives:<br>
 
 ### Step 5
 If the topic will be forwarded to the Business Analyst the submitter will be informed by mail. <br>
-Automatisation in [make Step 5](https://eu1.make.com/29939/scenarios/270953/edit)<br>:<br>
+Automatisation in [make Step 5](https://eu1.make.com/29939/scenarios/270953/edit):<br>
 ![05_Mail forward to BA](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/05_Mail%20forward%20to%20BA.PNG)<br>
 
 Mail which the submitter receives:<br>
@@ -144,7 +143,7 @@ Mail which the submitter receives:<br>
 
 ### Step 6
 If the topic is not feasible the submitter get a mail with the reason of rejection.<br>
-Automatisation in [make Step 6](https://eu1.make.com/29939/scenarios/275146/edit)<br>:<br>
+Automatisation in [make Step 6](https://eu1.make.com/29939/scenarios/275146/edit):<br>
 ![06_Mail rejection feasibility](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/06_Mail%20rejection%20feasibility.PNG)<br>
 
 Mail which the submitter receives:<br>
@@ -152,7 +151,7 @@ Mail which the submitter receives:<br>
 
 ### Step 7
 If it's an innovation idea the submitter will be informed about forwarding to innovation Board.<br>
-Automatisation in [make Step 7](https://eu1.make.com/29939/scenarios/275148/edit)<br>:<br>
+Automatisation in [make Step 7](https://eu1.make.com/29939/scenarios/275148/edit):<br>
 ![07_Mail forward to IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/07_Mail%20forward%20to%20IB.PNG)<br>
 
 Mail which the submitter receives:<br>
@@ -160,7 +159,7 @@ Mail which the submitter receives:<br>
 
 ### Step 8
 If the topic is rejected by the innovation Board the submitter is informed by mail. <br>
-Automatisation in [make Step 8](https://eu1.make.com/29939/scenarios/276392/edit)<br>:<br>
+Automatisation in [make Step 8](https://eu1.make.com/29939/scenarios/276392/edit):<br>
 ![08_Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/08_Mail%20rejection%20IB.PNG)<br>
 
 Mail which the submitter receives:<br>
@@ -168,7 +167,7 @@ Mail which the submitter receives:<br>
 
 ### Step 9
 If the idea is accepted by the innovation Board the submitter is informed that the project is put on Roadmap.<br>
-Automatisation in [make Step 9](https://eu1.make.com/29939/scenarios/276393/edit)<br>:<br>
+Automatisation in [make Step 9](https://eu1.make.com/29939/scenarios/276393/edit):<br>
 ![09_Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/09_Mail%20confirmation%20Roadmap.PNG)<br>
 
 Mail which the submitter receives:<br>
@@ -246,13 +245,16 @@ From every step
 # Artefact
 
 * [AS-IS Process Chranz BPMN](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/AS_IS_process.bpmn)
-* [TO-BE Process Chranz BPMN] link to to be process
+* [TO-BE Process Chranz BPMN](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE_process.bpmn)
+* [Decision Table 1] link to DMN 1
+* [Decision Table 2] link to DMN 2
+* [Decision Table 3] link to DMN 3
 * [ChatBot] link to dialog flow
 * [Google Sheet](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)
 * [Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
 * [Scenario in Make](https://eu1.make.com/29939/scenarios?folder=23367&tab=all)
 * [Export of Make] (https://github.com/DigiBP/Chranz/tree/master/Artefact/Digitalisation)
 * [Workflow in Camunda](https://digibp.herokuapp.com/camunda/app/tasklist/default/#/?searchQuery=%5B%5D&filter=4802bb7f-f9ef-11ea-a35f-9a370aa1b3d1&sorting=%5B%7B%22sortBy%22:%22created%22,%22sortOrder%22:%22desc%22%7D%5D)
-* [Website for Innovation Request] link to google site
+* [Website for Innovation Request](https://sites.google.com/view/chranz-idea-submission/home)
 * [Wiki in GitHub](https://github.com/DigiBP/Chranz/wiki)
 * ANYTHING ELSE???????????????
