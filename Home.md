@@ -93,7 +93,9 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 
 The process starts with a Google Form filled out by a submitter or by a conversation with the Dialogflow Chatbot offered as two available options for the submitter on the [Webpage](https://sites.google.com/view/chranz-idea-submission). 
 
-![Website Chranz AG](LINK TO PICTURE OF WEBSITE)  --->>>>>>>>>NEW SCREENSHOTS OF THE WEBPAGE!!!!!!!
+![Website Chranz AG](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_home.png)
+![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_google_form.png)
+![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_dialogflow.png)
 
 The data then is stored in the customer database by submitting the application [form](https://sites.google.com/view/chranz-idea-submission/google-form):<br>
 ![Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/form.png)<br>
@@ -115,7 +117,6 @@ Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit
 
 Mail which the submitter receives:<br>
 ![Mail confirmation](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20receipt.PNG)
-
 
 
 ### Step 3
