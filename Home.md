@@ -102,10 +102,10 @@ The data then is stored in the customer database by submitting the application f
 
 Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically. 
  
-![make_start_dialog_flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Dialog%20Flow.PNG)
+![01_Start with Dialog Flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Dialog%20Flow.PNG)
 [Start event with Dialogflow](https://eu1.make.com/29939/scenarios/276874/edit)
 
-![make_start_event_forms](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG)
+![01_Start with Google Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG)
 [Start event with Google Forms](https://eu1.make.com/29939/scenarios/260850/edit)
 
 ![make_send_email](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
@@ -117,32 +117,36 @@ Confirmation email for submitter
 
 ### Step 2
 
-![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/make_uclassify.png)
-[Text classification with Uclassify]https://eu1.make.com/29939/scenarios/265342/edit
+![make_uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/03_Uclassify.PNG)
+[Text classification with Uclassify](https://eu1.make.com/29939/scenarios/265342/edit)
 
 ### Step 3
-
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20rejection.png)
 Email to inform after topci evaluation submitter about rejection of his/her idea
 
 ### Step 4
-![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20update.png)
-Email to inform submitter about forwarding to business analyst of his/her idea update
+
+![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/email%20to%20submitter.%20rejection.png)
+Email to inform after topci evaluation submitter about rejection of his/her idea
 
 ### Step 5
-![](xxxxxxxxxxxx)
-Email to inform submitter after evaluation about rejection of his/her idea
+![05_Mail forward to BA](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/05_Mail%20forward%20to%20BA.PNG)
+Email to inform submitter about forwarding to business analyst of his/her idea update
 
 ### Step 6
-![](xxxxxxxxxxxxx)
-Email to inform submitter about forwarding to innovation board of his/her idea update
+![06_Mail rejection feasibility](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/06_Mail%20rejection%20feasibility.PNG)
+Email to inform submitter after evaluation about rejection of his/her idea
 
 ### Step 7
-![](xxxxxxxxxxxx)
-Email to inform submitter after innovation board about rejection of his/her idea
+![07_Mail forward to IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/07_Mail%20forward%20to%20IB.PNG)
+Email to inform submitter about forwarding to innovation board of his/her idea update
 
 ### Step 8
-![](xxxxxxxxxxxxx)
+![08_Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/08_Mail%20rejection%20IB.PNG)
+Email to inform submitter after innovation board about rejection of his/her idea
+
+### Step 9
+![09_Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/09_Mail%20confirmation%20Roadmap.PNG)
 Email to inform submitter about acceptance of his/her idea 
 
 ## Decision Table
