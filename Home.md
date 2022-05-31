@@ -97,8 +97,8 @@ The process starts with a Google Form filled out by a submitter or by a conversa
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_google_form.png)
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_dialogflow.png)
 
-The data then is stored in the customer database by submitting the application [form](https://sites.google.com/view/chranz-idea-submission/google-form):<br>
-![Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/form.png)<br>
+The data then is stored in the customer database:
+![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/google%20sheet.PNG)
 
 The process can be started with [Chatbot](https://sites.google.com/view/chranz-idea-submission/chatbot) as well:<br>
 ![Chatbot](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Chatbot.PNG)<br>
