@@ -87,7 +87,7 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 |![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_accepted.PNG)  | If the topic is accepted, it is the first time that the submitter gets informed about the status. This is done by manually.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_confirm_3.PNG)  | The last e-mail for the confirmation of the idea is sent by the system too.  | [Step 8](https://github.com/DigiBP/Chranz/wiki#step-8)  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_roadmap.PNG)  | As soon the topic is accepted it has to be put on the project roadmap.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_roadmap.PNG)  | This step is done still manually as the roadmap is planned in a separate tool with an interface.  | -  |
 
-##Digitalization steps 
+## Digitalization steps 
 
 ### Step 1
 
