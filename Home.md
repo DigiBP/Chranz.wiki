@@ -91,17 +91,16 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 
 ### Step 1
 
-The process starts with a Google Form filled out by a submitter or by a conversation with the Dialogflow Chatbot offered as two available options for the submitter on the [Webpage](https://sites.google.com/view/chranz-idea-submission). 
+The process starts on the [Webpage](https://sites.google.com/view/chranz-idea-submission) where two options are offered to a submitter: to fill out the Google Form or to start a conversation with the Dialogflow Chatbot
 
 ![Website Chranz AG](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_home.png)
+On this page the process can be started with [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSc8WZXfVw6vAe6gadb9PTGEBbUr3X0bhUluJS1TQbLmXJBFkQ/viewform?usp=sf_link) 
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_google_form.png)
+On this page the process can be started with [Chatbot](https://sites.google.com/view/chranz-idea-submission/chatbot)
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_dialogflow.png)
 
 The data then is stored in the customer database:
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/google%20sheet.PNG)
-
-The process can be started with [Chatbot](https://sites.google.com/view/chranz-idea-submission/chatbot) as well:<br>
-![Chatbot](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Chatbot.PNG)<br>
 
 Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically according the rules in make.<br>
 Start in [make Step 1 with Dialog Flow](https://eu1.make.com/29939/scenarios/276874/edit) with Chatbot:
