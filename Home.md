@@ -95,17 +95,18 @@ The process starts with a Google Form filled out by a submitter or by a conversa
 
 ![Website Chranz AG](LINK TO PICTURE OF WEBSITE)  --->>>>>>>>>NEW SCREENSHOTS OF THE WEBPAGE!!!!!!!
 
-The data then is stored in the customer database by submitting the application form 
+The data then is stored in the customer database by submitting the application form:<br>
+![Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/form.png)<br>
 
-![Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/form.png)
+The process can be started with Chatbot as well:<br>
+![Chatbot](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Chatbot.PNG)<br>
 
-
-Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically. 
+Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically. <br>
  
-![01_Start with Dialog Flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Dialog%20Flow.PNG)
-[Link to make Step 1 with Dialog Flow](https://eu1.make.com/29939/scenarios/276874/edit)
+![01_Start with Dialog Flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Dialog%20Flow.PNG)<br>
+[Link to make Step 1 with Dialog Flow](https://eu1.make.com/29939/scenarios/276874/edit)<br>
 
-![01_Start with Google Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG)
+![01_Start with Google Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG)<br>
 [Link to make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260850/edit)
 
 ### Step 2
