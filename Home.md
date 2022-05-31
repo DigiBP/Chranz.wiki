@@ -158,9 +158,6 @@ To automate the process the following decision table shows which business analys
 The last table is relevant for the deeper analysis. according to this table the business analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request.
 ![DMN_topic_forwarding](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_forwarding.png)
 
-
-
-**!!!!!!!!!!!Anja, I like the text below i just don't understand where do we need to put it - leave it here or move at the beginning of the sub chapter ?** ----->>>>>>>>>>>> CALL IT IMPROVEMVENTS????
 ## Improvements
 
 Newly, the requests are only accepted by means of a form. Thanks to this form, the submitter knows immediately which information has to be provided. By storing the e-mail, automatically triggered e-mails inform the submitter as soon as the status of the request changes.  
@@ -205,7 +202,7 @@ The proof of concept could successfully completed with the digitalisation of the
 
 * The decisions for a cancellation or go further are clear defined 
 
-* The working time per employee could be reduced due to aumated tasks
+* The working time per employee could be reduced due to automated tasks
 
 **Negative**
 
@@ -217,7 +214,7 @@ The proof of concept could successfully completed with the digitalisation of the
 # Artefact
 
 * [AS-IS Process Chranz BPMN](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/AS_IS_process.bpmn)
-* [TO-BE Process Chranz BPMN] linkt to to be process
+* [TO-BE Process Chranz BPMN] link to to be process
 * [ChatBot] link to dialog flow
 * [Google Sheet](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)
 * [Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
