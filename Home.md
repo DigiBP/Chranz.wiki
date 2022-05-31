@@ -235,7 +235,7 @@ The proof of concept could successfully completed with the digitalisation of the
 
 
 
-# Live Presentation
+# Video of the Workflow
 GIFs go here from every step
 -------->>>>>> STILL OPEn!!!!!<<<<<-----------
 
@@ -250,7 +250,7 @@ GIFs go here from every step
 * [Decision Table 2] link to DMN 2
 * [Decision Table 3] link to DMN 3
 * [ChatBot] link to dialog flow
-* [Google Sheet](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)
+* [Google Sheet](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)  ---->>>> IS IT NECESSARY, WHEN YOU CLICK ON THE LINK WITHOUT TO BE LOGGED IN, YOU HAVE NO ACCESS????????????????
 * [Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
 * [Scenario in Make](https://eu1.make.com/29939/scenarios?folder=23367&tab=all)
 * [Export of Make](https://github.com/DigiBP/Chranz/tree/master/Artefact/Digitalisation)
