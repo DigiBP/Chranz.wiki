@@ -218,7 +218,7 @@ To make the process more transparent, the system then checks the request accordi
 
 The assessment by the business analyst is carried out manually. However, there are fixed criteria that have to be checked and thus define the decision about a further assessment.
 
-Also after the decision about the feasibility will be informed automatically again. If the feedback is positive, the Innovation Manager takes over again and prepares the request for the Innovation Board. The final decision is deliberately made manually, since everyone on the board should stand behind it and no investment should be made on the basis of a DMN table.
+Also after the decision about the feasibility the submitter will be informed automatically again. If the feedback is positive, the Innovation Manager takes over again and prepares the request for the Innovation Board. The final decision is deliberately made manually, since everyone on the board should stand behind it and no investment should be made on the basis of a DMN table.
 
 At the end, the Innovation Board is again informed by mail and, if the decision is positive, the innovation is placed on the roadmap.
 
