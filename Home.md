@@ -26,12 +26,12 @@ It is also important to develop the platform further in order to remain competit
 
 # AS-IS Process  
 
-Even the process goes about innovation, the process is unstructured and not very innovative itself. The ideas and inputs come unstructured by mail from employees or suppliers. The innovation manager and reviews the request. There are no clearly defined rules and the decisions are often subjective as to whether or not to pursue a topic. In case of a rejection, the request is informed. However, if the request is reviewed more deeply, an assignment is made to a business analyst. This analyst then performs a more in-depth analysis to determine whether the idea is fundamentally feasible. The decision is then communicated back to the Innovation Manager. An e-mail is also sent to the client if the idea is not pursued further. If the innovation can be implemented in the existing platform, the Innovation Manager takes it to the Innovation Board. Here a board decides whether the platform is also willing to pay for this idea or not. After the decision, the submitter is informed about the final status. If the answer is positive, the project is put on the roadmap to plan the implementation. Current version of non-digitalizedAS-IS process is shown on image below. A more detailed view of the process can be found also at the following link [AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png)
+Even the process goes about innovation, the process is unstructured and not very innovative itself. The ideas and inputs come unstructured by mail from employees or suppliers. The innovation manager and reviews the request. There are no clearly defined rules and the decisions are often subjective as to whether or not to pursue a topic. In case of a rejection, the request is informed. However, if the request is reviewed more deeply, an assignment is made to a business analyst. This analyst then performs a more in-depth analysis to determine whether the idea is fundamentally feasible. The decision is then communicated back to the Innovation Manager. An e-mail is also sent to the client if the idea is not pursued further. If the innovation can be implemented in the existing platform, the Innovation Manager takes it to the Innovation Board. Here a board decides whether the platform is also willing to pay for this idea or not. After the decision, the submitter is informed about the final status. If the answer is positive, the project is put on the roadmap to plan the implementation. Current version of non-digitalizedAS-IS process is shown on image below. A more detailed view of the process can be found also at the following link [AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png). <br>
 
 ![AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png)
 
 
-## Issues: 
+## Issues
 
 At the moment the innovation process brings some problems. Below they are listed and was considered for the process redesign:
 
@@ -54,19 +54,19 @@ __**Unclear where the request is**__
 __**No clear rule for decision**__ 
 
 * Innovation Manager and Business Analyst decided more on the feeling than on clear rules 
-
-
+<br>
+<br>
 To sum it up, due to the high level of manual activities, the process has a high potential for errors and is not very transparent. 
 
 # TO-BE Digitalized Process 
 
-To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)  
+To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)  .
 
 The new digitalized process is shown on the following Figure:
 ![to-be process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)
 
 
-# Comparative analysis
+## Comparative analysis
 
 Below a comparison of all steps of the process between AS-IS and TO-BE is made to show explicit which task could be improved and which are still done by an employee.
 
@@ -95,25 +95,25 @@ The process starts with a Google Form filled out by a submitter or by a conversa
 
 ![Website Chranz AG](LINK TO PICTURE OF WEBSITE)  --->>>>>>>>>NEW SCREENSHOTS OF THE WEBPAGE!!!!!!!
 
-The data then is stored in the customer database by submitting the application form:<br>
+The data then is stored in the customer database by submitting the application [form](https://sites.google.com/view/chranz-idea-submission/google-form):<br>
 ![Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/form.png)<br>
 
-The process can be started with Chatbot as well:<br>
+The process can be started with [Chatbot](https://sites.google.com/view/chranz-idea-submission/chatbot) as well:<br>
 ![Chatbot](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Chatbot.PNG)<br>
 
-Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically. <br>
- 
+Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically according the rules in make. <br>
+Start in [make Step 1 with Dialog Flow](https://eu1.make.com/29939/scenarios/276874/edit)<br>with Chatbot:
 ![01_Start with Dialog Flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Dialog%20Flow.PNG)<br>
-[Link to make Step 1 with Dialog Flow](https://eu1.make.com/29939/scenarios/276874/edit)<br>
 
+Start in [make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260850/edit)
+with Form:
 ![01_Start with Google Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG)<br>
-[Link to make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260850/edit)
 
 ### Step 2
-After submitting the form a confirmation email is send automatically<br>
-Automatisation in make:<br>
+After submitting the form a confirmation email is send automatically.<br>
+Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit)<br>:<br>
 ![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
-[Link to make Step 2](https://eu1.make.com/29939/scenarios/260803/edit)<br>
+
 Mail which the submitter receives:<br>
 ![Mail confirmation](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20receipt.PNG)
 
@@ -121,56 +121,56 @@ Mail which the submitter receives:<br>
 
 ### Step 3
 The topic is set from Uclassify based on the text in innovation idea.<br>
-Automatisation in make:<br>
+Automatisation in [make Step 3](https://eu1.make.com/29939/scenarios/265342/edit):<br>
 ![03_Uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/03_Uclassify.PNG)<br>
-[Link to make Step 3](https://eu1.make.com/29939/scenarios/265342/edit)
+
 
 ### Step 4
 If the idea doesn't fit to the topic list it will be cancelled and the submitter is informed by mail.<br>
-Automatisation in make:<br>
+Automatisation in [make Step 4](https://eu1.make.com/29939/scenarios/270941/edit)<br>:<br>
 ![04_Mail rejection Topic](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/04_Mail%20rejection%20Topic.PNG)<br>
-[Link to make Step 4](https://eu1.make.com/29939/scenarios/270941/edit)<br>
+
 Mail which the submitter receives:<br>
 ![Mail rejection Topic](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20rejectionTopic.PNG)
 
 
 ### Step 5
 If the topic will be forwarded to the Business Analyst the submitter will be informed by mail. <br>
-Automatisation in make:<br>
+Automatisation in [make Step 5](https://eu1.make.com/29939/scenarios/270953/edit)<br>:<br>
 ![05_Mail forward to BA](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/05_Mail%20forward%20to%20BA.PNG)<br>
-[Link to make Step 5](https://eu1.make.com/29939/scenarios/270953/edit)<br>
+
 Mail which the submitter receives:<br>
 ![Mail forward to BA](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20forward%20to%20BA.PNG)
 
 ### Step 6
 If the topic is not feasible the submitter get a mail with the reason of rejection.<br>
-Automatisation in make:<br>
+Automatisation in [make Step 6](https://eu1.make.com/29939/scenarios/275146/edit)<br>:<br>
 ![06_Mail rejection feasibility](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/06_Mail%20rejection%20feasibility.PNG)<br>
-[Link to make Step 6](https://eu1.make.com/29939/scenarios/275146/edit)<br>
+
 Mail which the submitter receives:<br>
 ![Mail rejection feasibility](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20rejection%20feasibility.PNG)
 
 ### Step 7
 If it's an innovation idea the submitter will be informed about forwarding to innovation Board.<br>
-Automatisation in make:<br>
+Automatisation in [make Step 7](https://eu1.make.com/29939/scenarios/275148/edit)<br>:<br>
 ![07_Mail forward to IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/07_Mail%20forward%20to%20IB.PNG)<br>
-[Link to make Step 7](https://eu1.make.com/29939/scenarios/275148/edit)<br>
+
 Mail which the submitter receives:<br>
 ![Mail forward to IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20forward%20to%20IB.PNG)
 
 ### Step 8
 If the topic is rejected by the innovation Board the submitter is informed by mail. <br>
-Automatisation in make:<br>
+Automatisation in [make Step 8](https://eu1.make.com/29939/scenarios/276392/edit)<br>:<br>
 ![08_Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/08_Mail%20rejection%20IB.PNG)<br>
-[Link to make Step 8](https://eu1.make.com/29939/scenarios/276392/edit)<br>
+
 Mail which the submitter receives:<br>
 ![Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20rejection%20IB.PNG)
 
 ### Step 9
 If the idea is accepted by the innovation Board the submitter is informed that the project is put on Roadmap.<br>
-Automatisation in make:<br>
+Automatisation in [make Step 9](https://eu1.make.com/29939/scenarios/276393/edit)<br>:<br>
 ![09_Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/09_Mail%20confirmation%20Roadmap.PNG)<br>
-[Link to make Step 9](https://eu1.make.com/29939/scenarios/276393/edit)<br>
+
 Mail which the submitter receives:<br>
 ![Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20Roadmap.PNG)
 
