@@ -275,5 +275,6 @@ GIFs go here from every step
 * [Export of Make](https://github.com/DigiBP/Chranz/tree/master/Artefact/Digitalisation)
 * [Workflow in Camunda](https://digibp.herokuapp.com/camunda/app/tasklist/default/#/?searchQuery=%5B%5D&filter=4802bb7f-f9ef-11ea-a35f-9a370aa1b3d1&sorting=%5B%7B%22sortBy%22:%22created%22,%22sortOrder%22:%22desc%22%7D%5D)
 * [Website for Innovation Request](https://sites.google.com/view/chranz-idea-submission/home)
+* [own trained classifier](https://www.uclassify.com/manage/classifiers/team-chranz)
 * [Wiki in GitHub](https://github.com/DigiBP/Chranz/wiki)
 * ANYTHING ELSE???????????????
