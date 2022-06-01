@@ -269,12 +269,13 @@ GIFs go here from every step
 * [Decision Table 2] link to DMN 2
 * [Decision Table 3] link to DMN 3
 * [ChatBot] link to dialog flow
-* [Google Sheet](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)  ---->>>> IS IT NECESSARY, WHEN YOU CLICK ON THE LINK WITHOUT TO BE LOGGED IN, YOU HAVE NO ACCESS????????? ???????
+* [Google Sheet](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)  ->Please log in with Gmail account or ask for access
 * [Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
 * [Scenario in Make](https://eu1.make.com/29939/scenarios?folder=23367&tab=all)
 * [Export of Make](https://github.com/DigiBP/Chranz/tree/master/Artefact/Digitalisation)
 * [Workflow in Camunda](https://digibp.herokuapp.com/camunda/app/tasklist/default/#/?searchQuery=%5B%5D&filter=4802bb7f-f9ef-11ea-a35f-9a370aa1b3d1&sorting=%5B%7B%22sortBy%22:%22created%22,%22sortOrder%22:%22desc%22%7D%5D)
 * [Website for Innovation Request](https://sites.google.com/view/chranz-idea-submission/home)
 * [own trained classifier](https://www.uclassify.com/manage/classifiers/team-chranz)
+* [Real request example](https://docs.google.com/spreadsheets/d/1wlMzez6Ok9AFOHGrF36P1zcn8e3fAhBgoQruk6a3Q3c/edit#gid=0) ->Please log in with Gmail account or ask for access
 * [Wiki in GitHub](https://github.com/DigiBP/Chranz/wiki)
 * ANYTHING ELSE???????????????
