@@ -255,10 +255,6 @@ After removing the Webhook from this scenario process started to work without th
 
 # Video of the Workflow
 
-![test gif size]<img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_1.gif" width="700" height="300">
-
-
-
 Request by Chatbot, cancelled because of the maturity level:<br>
 ![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_1.gif)<br>
 [Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%201.mp4)
