@@ -253,21 +253,37 @@ SOLUTION AFTER BUG FIXXING
 ![02_Mail confirmation receipt_fixed version](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt_fixed%20version.PNG)
 
 # Video of the Workflow
-Request by Chatbot, cancelled because of the maturity level:
+Request by Chatbot, cancelled because of the maturity level:<br>
+![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_1.gif)<br>
 [Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%201.mp4)
-![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_1.gif)
 
-Request by Chatbot, cancelled because of the feasibilty analysis:
+Request by Chatbot, cancelled because of the feasibilty analysis:<br>
+![Chatbot 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_2.gif)<br>
 [Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%202.mp4)
-![Chatbot 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_2.gif)
 
-Request by Chatbot, cancelled because of Innovation Board decision:
+Request by Chatbot, cancelled because of Innovation Board decision:<br>
+![Chatbot 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_3.gif)<br>
 [Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%203.mp4)
-![Chatbot 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_3.gif)
 
-Request by Chatbot, idea accepted:
+Request by Chatbot, idea accepted:<br>
+![Chatbot 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_4.gif)<br>
 [Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%20.mp4)
-![Chatbot 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_4.gif)
+
+Request by Google form, cancelled because of the maturity level:<br>
+![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google_form_1.gif)<br>
+[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google%20form%201.mp4)
+
+Request by Google form, cancelled because of the feasibilty analysis:<br>
+![Chatbot 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google_form_2.gif)<br>
+[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google%20form%202.mp4)
+
+Request by Google form, cancelled because of Innovation Board decision:<br>
+![Chatbot 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google_form_3.gif)<br>
+[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google%20form%203.mp4)
+
+Request by Google form, idea accepted:<br>
+![Chatbot 4](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google_form_4.gif)<br>
+[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google%20form%204.mp4)
 
 # Artefact
 
