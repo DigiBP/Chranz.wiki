@@ -26,7 +26,7 @@ It is also important to develop the platform further in order to remain competit
 
 # AS-IS Process  
 
-Even the process goes about innovation, the process is unstructured and not very innovative itself. The ideas and inputs come unstructured by mail from employees or suppliers. The Innovation Manager receives the request and reviews it. There are no clearly defined rules and the decisions are often subjective as to whether or not to pursue a topic. In case of a rejection, the request is informed. However, if the request is reviewed in more detail, a business analyst is assigned. This analyst performs a more in-depth analysis to determine whether the idea is fundamentally feasible. The decision is then communicated back to the Innovation Manager. An e-mail is also sent to the client if the idea is not pursued further. If the innovation can be implemented in the existing platform, the Innovation Manager takes it to the Innovation Board. This board decides if the platform is willing to pay for this idea or not. After the decision, the submitter is informed about the final status. If the answer is positive, the project is put on the roadmap to plan the implementation. Current version of non-digitalized AS-IS process is shown on image below. A more detailed view of the process can be found also at the following link [AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png). <br>
+Even the process goes about innovation, the process is unstructured and not very innovative itself. The ideas and inputs come unstructured by e-mail from employees or suppliers. The Innovation Manager receives the request and reviews it. There are no clearly defined rules and the decisions are often subjective as to whether or not to pursue a topic. In case of a rejection, the request is informed. However, if the request is reviewed in more detail, a Business Analyst is assigned. This analyst performs a more in-depth analysis to determine whether the idea is fundamentally feasible. The decision is then communicated back to the Innovation Manager. An e-mail is also sent to the client if the idea is not pursued further. If the innovation can be implemented in the existing platform, the Innovation Manager takes it to the Innovation Board. This board decides if the platform is willing to pay for this idea or not. After the decision, the submitter is informed about the final status. If the answer is positive, the project is put on the roadmap to plan the implementation. Current version of non-digitalized AS-IS process is shown on image below. A more detailed view of the process can be found also at the following link [AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png). <br>
 
 ![AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png)
 
@@ -37,7 +37,7 @@ At the moment the innovation process brings some problems. Below they are listed
 
 __**Quality of request**__ 
 
-* Unstructured by E-Mail with bad information content 
+* Unstructured by e-mail with bad information content 
 
 * Must-information are not published yet and therefore not covered in the request
 
@@ -72,18 +72,18 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 
 | AS-IS process | Description   |TO-BE process  | Description   |      Link     |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ![as-is start](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_start.PNG)  | The submitter send an manual e-mail to the innovation Manager who has to confirm the receipt manually. The quality of the request is often insufficient, as no clear rules are set and no template exist. | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_start.PNG)| With the new process an idea has to be submitted by a form. All necessary information are submitted. Additional to that the submitter gets an automated e-mail with the confirmation of receipt.  | [Step 1 (structured request)](https://github.com/DigiBP/Chranz/wiki#step-1) <br>[Step 2 (Mail confirmation)](https://github.com/DigiBP/Chranz/wiki#step-2) | 
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_check_idea.PNG)  | The innovation Manager checks the request manually, if he needs more information he get in touch with the submitter. After checking the request it was decided manually if the topic will get a deeper analysis or not.  |![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_uclassify.PNG) ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_check_idea.PNG) | This task was not automatised as the team think each request is worth to be checked manually. If necessary the innovation Manager can change the information before it get automated classified to a topic from the system.   | [Step 3](https://github.com/DigiBP/Chranz/wiki#step-3)  |
+| ![as-is start](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_start.PNG)  | The submitter send an manual e-mail to the Innovation Manager who has to confirm the receipt manually. The quality of the request is often insufficient, as no clear rules are set and no template exist. | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_start.PNG)| With the new process an idea has to be submitted by a form. All necessary information are submitted. Additional to that the submitter gets an automated e-mail with the confirmation of receipt.  | [Step 1 (structured request)](https://github.com/DigiBP/Chranz/wiki#step-1) <br>[Step 2 (Mail confirmation)](https://github.com/DigiBP/Chranz/wiki#step-2) | 
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_check_idea.PNG)  | The Innovation Manager checks the request manually, if he needs more information he get in touch with the submitter. After checking the request it was decided manually if the topic will get a deeper analysis or not.  |![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_uclassify.PNG) ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_check_idea.PNG) | This task was not automatised as the team think each request is worth to be checked manually. If necessary the Innovation Manager can change the information before it get automated classified to a topic from the system.   | [Step 3](https://github.com/DigiBP/Chranz/wiki#step-3)  |
 | -  | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_relevance.PNG)| According to fixed rules the topic will be classified as relevant or not.  | [Decision 1](https://github.com/DigiBP/Chranz/wiki#decision-table-1) |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_1.PNG)  | If the topic is not relevant an information email with reject reason was sent to the requester.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_1.PNG)  | This step is now automatised and the e-mail is sent from the system.  | [Step 4](https://github.com/DigiBP/Chranz/wiki#step-4)  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_1.PNG)  | If the topic is not relevant an information e-mail with reject reason was sent to the requester.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_1.PNG)  | This step is now automatised and the e-mail is sent from the system.  | [Step 4](https://github.com/DigiBP/Chranz/wiki#step-4)  |
 | - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_1.PNG)| In difference to the As-Is process the submitter gets informed that the topic gets a deeper analysis from the Business Analyst.  | [Step 5](https://github.com/DigiBP/Chranz/wiki#step-5)  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward.PNG)  | Before updating the process the Business Analyst was informed by the innovation Manager oral or by e-mail.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_forward.PNG)  | With the new process the order is directly placed in camunda to the correct Business Analyst according to the decision table.   | [Decision 2](https://github.com/DigiBP/Chranz/wiki#decision-table-2)  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_feasibility.PNG)  | In the as-is process the Business Analyst evaluates the topic and decided directly if the topic goes to the innovation board or is rejected.  |  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility.PNG)![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility%20check.PNG)  | The evaluation is still a manual task with the business analyst but now he can select different criteria. According to them the decision table accept or reject the request. | [Decision 3](https://github.com/DigiBP/Chranz/wiki#decision-table-3)  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.1.PNG)  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.2.PNG)| If the topic is rejected the business analyst informs the innovation manager who has to send an e-mail manual.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_2.PNG) | After changing the process the e-mail is sent automatically when the idea isn't feasible and the innovation manager does not need to be involved.  |  [Step 6](https://github.com/DigiBP/Chranz/wiki#step-6)  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward.PNG)  | Before updating the process the Business Analyst was informed by the Innovation Manager oral or by e-mail.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_forward.PNG)  | With the new process the order is directly placed in camunda to the correct Business Analyst according to the decision table.   | [Decision 2](https://github.com/DigiBP/Chranz/wiki#decision-table-2)  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_feasibility.PNG)  | In the as-is process the Business Analyst evaluates the topic and decided directly if the topic goes to the Innovation Board or is rejected.  |  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility.PNG)![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_feasibility%20check.PNG)  | The evaluation is still a manual task with the Business Analyst but now he can select different criteria. According to them the decision table accept or reject the request. | [Decision 3](https://github.com/DigiBP/Chranz/wiki#decision-table-3)  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.1.PNG)  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.2.PNG)| If the topic is rejected the Business Analyst informs the Innovation Manager who has to send an e-mail manual.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_2.PNG) | After changing the process the e-mail is sent automatically when the idea isn't feasible and the Innovation Manager does not need to be involved.  |  [Step 6](https://github.com/DigiBP/Chranz/wiki#step-6)  |
 | - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_2.PNG)| Like usual in the new process the submitter gets informed about the forwarding to the next stage.  | [Step 7](https://github.com/DigiBP/Chranz/wiki#step-7)  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward_im.PNG)  | To make sure that the idea will be discussed the innovation manager needs to be informed manually.  | -  | With the workflow process the innovation manager get the task automatically.  | - |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_innoboard.PNG)  | The innovation manager prepare the slides with the necessary information that the topic can be discusses in the innovation board for a final decision.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_innoboard.PNG)  | This step didn't changed. The task is includes the same manual steps.  | - |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_3.PNG)  | As before if the topic is declined the innovation manager inform manually the submitter.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_3.PNG)  | The system takes as well the automated information.  | [Step 8](https://github.com/DigiBP/Chranz/wiki#step-8)  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward_im.PNG)  | To make sure that the idea will be discussed the Innovation Manager needs to be informed manually.  | -  | With the workflow process the Innovation Manager get the task automatically.  | - |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_innoboard.PNG)  | The Innovation Manager prepare the slides with the necessary information that the topic can be discusses in the Innovation Board for a final decision.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_innoboard.PNG)  | This step didn't changed. The task is includes the same manual steps.  | - |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_3.PNG)  | As before if the topic is declined the Innovation Manager inform manually the submitter.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_3.PNG)  | The system takes as well the automated information.  | [Step 8](https://github.com/DigiBP/Chranz/wiki#step-8)  |
 |![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_accepted.PNG)  | If the topic is accepted, it is the first time that the submitter gets informed about the status. This is done by manually.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_confirm_3.PNG)  | The last e-mail for the confirmation of the idea is sent by the system too.  | [Step 9](https://github.com/DigiBP/Chranz/wiki#step-9)  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_roadmap.PNG)  | As soon the topic is accepted it has to be put on the project roadmap.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_roadmap.PNG)  | This step is done still manually as the roadmap is planned in a separate tool with an interface.  | -  |
 
@@ -92,14 +92,13 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 ### Step 1
 
 The process starts on the [Webpage](https://sites.google.com/view/chranz-idea-submission) where two options are offered to a submitter: to fill out the Google Form or to start a conversation with the Dialogflow Chatbot
-![Website Chranz AG](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_home.png)<br>
-<br>
+![Website Chranz AG](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_home.png)<br><br>
 On this page the process can be started with [Google Form](https://sites.google.com/view/chranz-idea-submission/google-form) 
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_google_form.png)<br><br>
 On this page the process can be started with [Chatbot](https://sites.google.com/view/chranz-idea-submission/chatbot)
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_dialogflow.png)
 
-The data then is stored in the customer database:
+The data then is stored in the innovation database:
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/google%20sheet.PNG)
 
 Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically according the rules in make.<br>
@@ -111,11 +110,11 @@ Start in [make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260
 
 
 ### Step 2
-After submitting the form a confirmation email is send automatically.<br>
+After submitting the form a confirmation e-mail is send automatically.<br>
 Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit):<br>
 ![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
 
-Mail which the submitter receives:<br>
+E-mail which the submitter receives:<br>
 ![Mail confirmation](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20receipt.PNG)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
@@ -128,61 +127,61 @@ Automatisation in [make Step 3](https://eu1.make.com/29939/scenarios/265342/edit
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 4
-If the idea doesn't fit to the topic list it will be cancelled and the submitter is informed by mail.<br>
+If the idea doesn't fit to the topic list it will be cancelled and the submitter is informed by e-mail.<br>
 Automatisation in [make Step 4](https://eu1.make.com/29939/scenarios/270941/edit):<br>
 ![04_Mail rejection Topic](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/04_Mail%20rejection%20Topic.PNG)<br>
 
-Mail which the submitter receives:<br>
+E-mail which the submitter receives:<br>
 ![Mail rejection Topic](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20rejectionTopic.PNG)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 5
-If the topic will be forwarded to the Business Analyst the submitter will be informed by mail. <br>
+If the topic will be forwarded to the Business Analyst the submitter will be informed by e-mail. <br>
 Automatisation in [make Step 5](https://eu1.make.com/29939/scenarios/270953/edit):<br>
 ![05_Mail forward to BA](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/05_Mail%20forward%20to%20BA.PNG)<br>
 
-Mail which the submitter receives:<br>
+E-mail which the submitter receives:<br>
 ![Mail forward to BA](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20forward%20to%20BA.PNG)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 6
-If the topic is not feasible the submitter get a mail with the reason of rejection.<br>
+If the topic is not feasible the submitter get a e-mail with the reason of rejection.<br>
 Automatisation in [make Step 6](https://eu1.make.com/29939/scenarios/275146/edit):<br>
 ![06_Mail rejection feasibility](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/06_Mail%20rejection%20feasibility.PNG)<br>
 
-Mail which the submitter receives:<br>
+E-mail which the submitter receives:<br>
 ![Mail rejection feasibility](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20rejection%20feasibility.PNG)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 7
-If it's an innovation idea the submitter will be informed about forwarding to innovation Board.<br>
+If it's an innovation idea the submitter will be informed about forwarding to Innovation Board.<br>
 Automatisation in [make Step 7](https://eu1.make.com/29939/scenarios/275148/edit):<br>
 ![07_Mail forward to IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/07_Mail%20forward%20to%20IB.PNG)<br>
 
-Mail which the submitter receives:<br>
+E-mail which the submitter receives:<br>
 ![Mail forward to IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20forward%20to%20IB.PNG)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 8
-If the topic is rejected by the innovation Board the submitter is informed by mail. <br>
+If the topic is rejected by the Innovation Board the submitter is informed by e-mail. <br>
 Automatisation in [make Step 8](https://eu1.make.com/29939/scenarios/276392/edit):<br>
 ![08_Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/08_Mail%20rejection%20IB.PNG)<br>
 
-Mail which the submitter receives:<br>
+E-mail which the submitter receives:<br>
 ![Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20rejection%20IB.PNG)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 9
-If the idea is accepted by the innovation Board the submitter is informed that the project is put on Roadmap.<br>
+If the idea is accepted by the Innovation Board the submitter is informed that the project is put on Roadmap.<br>
 Automatisation in [make Step 9](https://eu1.make.com/29939/scenarios/276393/edit):<br>
 ![09_Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/09_Mail%20confirmation%20Roadmap.PNG)<br>
 
-Mail which the submitter receives:<br>
+E-mail which the submitter receives:<br>
 ![Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20Roadmap.PNG)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
@@ -197,13 +196,13 @@ The first decision is made in the beginning of the process. This table will be u
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Decision Table 2
-To automate the process the following decision table shows which business analyst takes responsible for which topic. All topics have a specialist even if the topic is not relevant at the moment. If a change in the first table is made the second decision table is still working.
+To automate the process the following decision table shows which Business Analyst takes responsible for which topic. All topics have a specialist even if the topic is not relevant at the moment. If a change in the first table is made the second decision table is still working.
 ![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Decision Table 3
-The last table is relevant for the deeper analysis. according to this table the business analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request.
+The last table is relevant for the deeper analysis. according to this table the Business Analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request.
 ![DMN_topic_forwarding](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_forwarding.png)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
@@ -214,13 +213,13 @@ Newly, the requests are only accepted by means of a Google form or via a convers
 
 To facilitate the work of the Innovation Manager, the request is checked immediately after receipt and automatically assigned to a topic using text mining. However, the Innovation Manager still has the possibility to intervene and eliminate any ambiguities in the request.
 
-To make the process more transparent, the system then checks the request according to defined criteria and decides whether the topic must be rejected or checked in more detail. Depending on the topic, the request is forwarded to another business analyst. The client is informed of the decision by e-mail. All checks and forwarding are automated.
+To make the process more transparent, the system then checks the request according to defined criteria and decides whether the topic must be rejected or checked in more detail. Depending on the topic, the request is forwarded to a Business Analyst. The client is informed of the decision by e-mail. All checks and forwarding are automated.
 
-The assessment by the business analyst is carried out manually. However, there are fixed criteria that have to be checked and thus define the decision about a further assessment.
+The assessment by the Business Analyst is carried out manually. However, there are fixed criteria that have to be checked and thus define the decision about a further assessment.
 
 Also after the decision about the feasibility the submitter will be informed automatically again. If the feedback is positive, the Innovation Manager takes over again and prepares the request for the Innovation Board. The final decision is deliberately made manually, since everyone on the board should stand behind it and no investment should be made on the basis of a DMN table.
 
-At the end, the Innovation Board is again informed by mail and, if the decision is positive, the innovation is placed on the roadmap.
+At the end, the Innovation Board is again informed by e-mail and, if the decision is positive, the innovation is placed on the roadmap.
 
 # Conclusion
 With the redesign a large part could be automated and the satisfaction internally as well as with the submitters could be increased.
@@ -230,26 +229,22 @@ The newly clearly defined rules do not only help internally with the decision. T
 
 Thanks to the overview in Camunda, it is always clearly visible at which point the request stands and thanks to the order placement via Camunda, the e-mail flood could be reduced a bit. It is also ensured that no request is forgotten anymore.
 
-Basically, the problem points could be eliminated and satisfaction increased. Only the overall processing time could not be improved. However, this is difficult to achieve because the Innovation Board only meets a few times a year and makes the final decision on an introduction. On the other hand, the processing time of the employees could be reduced. 
+Basically, the problem points could be eliminated and satisfaction increased. Only the overall processing time could not be improved. However, this is difficult to achieve because the Innovation Board only meets once a month and makes the final decision on an introduction. On the other hand, the processing time of the employees could be reduced. 
 
 The proof of concept could successfully completed with the digitalisation of the innovation process. This allows further optimisation in other processes like Roadmap planning or Change Request. If this happen those process can be connected to each other.
 
 **Positive**
 
 * The request is standardized and necessary information are communicated 
-
 * For each request it can be checked in Camunda where it is 
-
-* The requester is informed regularly per Mail about the status 
-
+* The requester is informed regularly per e-mail about the status 
 * The decisions for a cancellation or go further are clear defined 
-
 * The working time per employee could be reduced due to automated tasks
 
 **Negative**
 
 * Process time could not be reduced as the Innovation Board is needed for final positive decision
-* The innovation process has no interface to the roadmap or Change Request at the moment. In this case it cannot be forwarded automated, the innovation process has the cancelled and the other process has to started manually
+* The innovation process has no interface to the roadmap or Change Request at the moment. In this case the request cannot be forwarded automated, the innovation process has to be cancelled and the other process has to be started manually
 
 
 
