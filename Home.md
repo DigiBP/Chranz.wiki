@@ -246,11 +246,12 @@ The proof of concept could successfully completed with the digitalisation of the
 * The innovation process has no interface to the roadmap or Change Request at the moment. In this case the request cannot be forwarded automated, the innovation process has to be cancelled and the other process has to be started manually
 
 # Error handling
-ISSUE WITH FIRST TRY
-Initially the scenario for the Step 2 - automatically sending email to submitter after he/she submit the form, was created with a Webhook. But the execution of the process took a long time and the scenario had to be run several times until the necessary variables were received to automatically send the email. After removing the Webhook from the scenario process started to work without a delay. 
+Initially the scenario for the Step 2 - automatically sending email to submitter after he/she submit the form, was created with a Webhook. But the execution of the process took a long time and the scenario had to be run several times manually until the necessary variables were received to automatically send the email. 
 Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit):
 ![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
-SOLUTION AFTER BUG FIXXING
+After removing the Webhook from this scenario process started to work without this issue. To solve the possible problem with a waiting time the filter was implemented for the connection of "HTTP make a request" and "Send an email" elements. The scenario will be executed after getting the needed variable "submitterEmail" and it will wait until it gets the variable, but it will not crush. So for the final version it was decided to keep this version. 
+
++++++++++++++++++++CHANGE THE SCREENSHOT FOR ONE WITH IMPLEMENTED FILTER?????
 ![02_Mail confirmation receipt_fixed version](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt_fixed%20version.PNG)
 
 # Video of the Workflow
