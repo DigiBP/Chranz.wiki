@@ -251,7 +251,6 @@ Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit
 ![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
 After removing the Webhook from this scenario process started to work without this issue. To solve the possible problem with a waiting time the filter was implemented for the connection of "HTTP make a request" and "Send an email" elements. The scenario will be executed after getting the needed variable "submitterEmail" and it will wait until it gets the variable, but it will not crush. So for the final version it was decided to keep this version. 
 
-+++++++++++++++++++CHANGE THE SCREENSHOT FOR ONE WITH IMPLEMENTED FILTER?????
 ![02_Mail confirmation receipt_fixed version](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt_fixed%20version.PNG)
 
 # Video of the Workflow
