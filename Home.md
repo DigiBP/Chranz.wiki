@@ -112,7 +112,7 @@ Start in [make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260
 ### Step 2
 After submitting the form a confirmation e-mail is send automatically.<br>
 Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit):<br>
-![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
+![02_Mail confirmation receipt_fixed version](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt_fixed%20version.PNG)
 
 E-mail which the submitter receives:<br>
 ![Mail confirmation](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20receipt.PNG)
@@ -246,12 +246,15 @@ The proof of concept could successfully completed with the digitalisation of the
 * Process time could not be reduced as the Innovation Board is needed for final positive decision
 * The innovation process has no interface to the roadmap or Change Request at the moment. In this case the request cannot be forwarded automated, the innovation process has to be cancelled and the other process has to be started manually
 
-
-
+# Bugfixxing
+ISSUE WITH FIRST TRY
+![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
+SOLUTION AFTER BUG FIXXING
+![02_Mail confirmation receipt_fixed version](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt_fixed%20version.PNG)
 
 # Video of the Workflow
-GIFs go here from every step
--------->>>>>> STILL OPEn!!!!!<<<<<-----------
+Request by Chatbot, cancelled because of the maturity level:
+![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%201.mp4)
 
 
 
