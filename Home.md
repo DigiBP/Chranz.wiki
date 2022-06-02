@@ -254,12 +254,20 @@ SOLUTION AFTER BUG FIXXING
 
 # Video of the Workflow
 Request by Chatbot, cancelled because of the maturity level:
-
-[Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%201.mp4)
+[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%201.mp4)
 ![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_1.gif)
-![]()
 
+Request by Chatbot, cancelled because of the feasibilty analysis:
+[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%202.mp4)
+![Chatbot 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_2.gif)
 
+Request by Chatbot, cancelled because of Innovation Board decision:
+[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%203.mp4)
+![Chatbot 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_3.gif)
+
+Request by Chatbot, idea accepted:
+[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%20.mp4)
+![Chatbot 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_4.gif)
 
 # Artefact
 
