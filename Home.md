@@ -254,6 +254,11 @@ After removing the Webhook from this scenario process started to work without th
 ![02_Mail confirmation receipt_fixed version](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt_fixed%20version.PNG)
 
 # Video of the Workflow
+
+![test gif size]<img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_1.gif" width="400" height="790">
+
+
+
 Request by Chatbot, cancelled because of the maturity level:<br>
 ![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_1.gif)<br>
 [Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%201.mp4)
