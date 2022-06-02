@@ -21,7 +21,7 @@ Chranz AG is a SME and works in the banking industry. Chranz AG provides various
 
 With the created platform Chranz AG takes over the orchestration of different suppliers and ensures that the bank itself can concentrate in doing banking. The banks themselves can benefit from the larger community by sharing costs and maintaining a regular exchange among peers.  
 
-It is also important to develop the platform further in order to remain competitive. For this reason, an Innovation Board was founded at Chranz AG. This is led by an Innovation Manager of Chranz AG. However, all employees of Chranz AG and also the customer banks can bring new inputs. To give an overview waht cases are treated in innovation process some real innovation cases are listed here. 
+It is also important to develop the platform further in order to remain competitive. For this reason, an Innovation Board was founded at Chranz AG. This is led by an Innovation Manager of Chranz AG. However, all employees of Chranz AG and also the customer banks can bring new inputs. To give an overview waht cases are treated in innovation process some real innovation cases are listed [here](https://github.com/DigiBP/Chranz/blob/master/Artefact/various/Real%20case%20example.png). 
 
 
 # AS-IS Process  
@@ -302,6 +302,6 @@ Request by Google form, idea accepted:<br>
 * [own trained classifier](https://www.uclassify.com/manage/classifiers/team-chranz)
 * [Google Sheet for Google Form](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)  ->Please log in with Gmail account or ask for access
 * [Google Sheet for Chatbot](https://docs.google.com/spreadsheets/d/15mPaGehm32Bxs6qGlBPsQkI-NH1no8703--bKqPQDg8/edit#gid=0)  ->Please log in with Gmail account or ask for access
-* [Real request example](https://docs.google.com/spreadsheets/d/1wlMzez6Ok9AFOHGrF36P1zcn8e3fAhBgoQruk6a3Q3c/edit#gid=0) ->Please log in with Gmail account or ask for access
+* [Real request example](https://github.com/DigiBP/Chranz/blob/master/Artefact/various/Real%20case%20example.png)
 * [Wiki in GitHub](https://github.com/DigiBP/Chranz/wiki)
 
