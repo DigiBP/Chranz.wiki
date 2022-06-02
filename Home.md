@@ -60,10 +60,10 @@ To sum it up, due to the high level of manual activities, the process has a high
 
 # TO-BE Digitalized Process 
 
-To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)  .
+To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/TO_BE_process.png)  .
 
 The new digitalized process is shown on the following figure:
-![to-be process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)
+![to-be process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/TO_BE_process.png)
 
 
 ## Comparative analysis
@@ -289,10 +289,11 @@ Request by Google form, idea accepted:<br>
 
 * [AS-IS Process Chranz BPMN](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/AS_IS_process.bpmn)
 * [TO-BE Process Chranz BPMN](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE_process.bpmn)
-* [Decision Table 1] link to DMN 1
-* [Decision Table 2] link to DMN 2
-* [Decision Table 3] link to DMN 3
+* [Decision Table 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE%20DMN%20Topic%20relevance.dmn)
+* [Decision Table 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE%20DMN%20Specialist.dmn)
+* [Decision Table 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE_DMN%20Topic%20forwarding.dmn)
 * [ChatBot] link to dialog flow
+* [Export of ChatBot](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/Chatbot.zip)
 * [Google Sheet](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)  ->Please log in with Gmail account or ask for access
 * [Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
 * [Scenario in Make](https://eu1.make.com/29939/scenarios?folder=23367&tab=all)
