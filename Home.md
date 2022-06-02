@@ -19,14 +19,14 @@ Authors: <br>
 
 Chranz AG is a SME and works in the banking industry. Chranz AG provides various services for regional banks in areas such as legal, IT management, controlling, risk management and marketing.  
 
-With the created platform Chranz AG takes over the orchestration of different suppliers and ensures that the bank itself can concentrate in doing banking. The banks themselves can benefit from the larger community by sharing costs and regular exchanges among like-minded people.  
+With the created platform Chranz AG takes over the orchestration of different suppliers and ensures that the bank itself can concentrate in doing banking. The banks themselves can benefit from the larger community by sharing costs and maintaining a regular exchange among peers.  
 
 It is also important to develop the platform further in order to remain competitive. For this reason, an Innovation Board was founded at Chranz AG. This is led by an Innovation Manager of Chranz AG. However, all employees of Chranz AG and also the customer banks can bring new inputs.  
 
 
 # AS-IS Process  
 
-Even the process goes about innovation, the process is unstructured and not very innovative itself. The ideas and inputs come unstructured by mail from employees or suppliers. The innovation manager and reviews the request. There are no clearly defined rules and the decisions are often subjective as to whether or not to pursue a topic. In case of a rejection, the request is informed. However, if the request is reviewed more deeply, an assignment is made to a business analyst. This analyst then performs a more in-depth analysis to determine whether the idea is fundamentally feasible. The decision is then communicated back to the Innovation Manager. An e-mail is also sent to the client if the idea is not pursued further. If the innovation can be implemented in the existing platform, the Innovation Manager takes it to the Innovation Board. Here a board decides whether the platform is also willing to pay for this idea or not. After the decision, the submitter is informed about the final status. If the answer is positive, the project is put on the roadmap to plan the implementation. Current version of non-digitalizedAS-IS process is shown on image below. A more detailed view of the process can be found also at the following link [AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png). <br>
+Even the process goes about innovation, the process is unstructured and not very innovative itself. The ideas and inputs come unstructured by mail from employees or suppliers. The Innovation Manager receives the request and reviews it. There are no clearly defined rules and the decisions are often subjective as to whether or not to pursue a topic. In case of a rejection, the request is informed. However, if the request is reviewed in more detail, a business analyst is assigned. This analyst performs a more in-depth analysis to determine whether the idea is fundamentally feasible. The decision is then communicated back to the Innovation Manager. An e-mail is also sent to the client if the idea is not pursued further. If the innovation can be implemented in the existing platform, the Innovation Manager takes it to the Innovation Board. This board decides if the platform is willing to pay for this idea or not. After the decision, the submitter is informed about the final status. If the answer is positive, the project is put on the roadmap to plan the implementation. Current version of non-digitalized AS-IS process is shown on image below. A more detailed view of the process can be found also at the following link [AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png). <br>
 
 ![AS-IS Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/AS_IS_process.png)
 
@@ -39,13 +39,13 @@ __**Quality of request**__
 
 * Unstructured by E-Mail with bad information content 
 
-* Must-information are often not published and not covered in the request
+* Must-information are not published yet and therefore not covered in the request
 
 __**Innovation ideas are listed on a PowerPoint**__
 
 * High error rate due to manual work (forgotten, not current) 
 
-__**Unclear where the request is**__
+__**Unclear which status the request has**__
 
 * The requester get only an information when the idea was cancelled 
 
@@ -62,7 +62,7 @@ To sum it up, due to the high level of manual activities, the process has a high
 
 To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)  .
 
-The new digitalized process is shown on the following Figure:
+The new digitalized process is shown on the following figure:
 ![to-be process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/To_BE_process.png)
 
 
@@ -92,10 +92,9 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 ### Step 1
 
 The process starts on the [Webpage](https://sites.google.com/view/chranz-idea-submission) where two options are offered to a submitter: to fill out the Google Form or to start a conversation with the Dialogflow Chatbot
-
-![Website Chranz AG](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_home.png)
-On this page the process can be started with [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSc8WZXfVw6vAe6gadb9PTGEBbUr3X0bhUluJS1TQbLmXJBFkQ/viewform?usp=sf_link) 
-![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_google_form.png)
+![Website Chranz AG](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_home.png)<br>
+On this page the process can be started with [Google Form](https://sites.google.com/view/chranz-idea-submission/google-form) 
+![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_google_form.png)<br>
 On this page the process can be started with [Chatbot](https://sites.google.com/view/chranz-idea-submission/chatbot)
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_dialogflow.png)
 
