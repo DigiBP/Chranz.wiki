@@ -54,10 +54,9 @@ __**Unclear which status the request has**__
 __**No clear rule for decision**__ 
 
 * Innovation Manager and Business Analyst decided more on the feeling than on clear rules 
-<br>
-<br>
+
 To sum it up, due to the high level of manual activities, the process has a high potential for errors and is not very transparent. 
-<br>
+
 # TO-BE Digitalized Process 
 
 To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/TO_BE_process.png)  .
@@ -246,8 +245,10 @@ The proof of concept could successfully completed with the digitalisation of the
 * Process time could not be reduced as the Innovation Board is needed for final positive decision
 * The innovation process has no interface to the roadmap or Change Request at the moment. In this case the request cannot be forwarded automated, the innovation process has to be cancelled and the other process has to be started manually
 
-# Bugfixxing
+# Error handling
 ISSUE WITH FIRST TRY
+Initially the scenario for the Step 2 - automatically sending email to submitter after he/she submit the form, was created with a Webhook. But the execution of the process took a long time and the scenario had to be run several times until the necessary variables were received to automatically send the email. After removing the Webhook from the scenario process started to work without a delay. 
+Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit):
 ![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
 SOLUTION AFTER BUG FIXXING
 ![02_Mail confirmation receipt_fixed version](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt_fixed%20version.PNG)
