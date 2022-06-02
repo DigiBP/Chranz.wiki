@@ -254,8 +254,10 @@ SOLUTION AFTER BUG FIXXING
 
 # Video of the Workflow
 Request by Chatbot, cancelled because of the maturity level:
-![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%201.mp4)
 
+[Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%201.mp4)
+![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_1.gif)
+![]()
 
 
 
