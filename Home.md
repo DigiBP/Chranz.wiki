@@ -57,7 +57,7 @@ __**No clear rule for decision**__
 <br>
 <br>
 To sum it up, due to the high level of manual activities, the process has a high potential for errors and is not very transparent. 
-
+<br>
 # TO-BE Digitalized Process 
 
 To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/TO_BE_process.png)  .
@@ -292,15 +292,15 @@ Request by Google form, idea accepted:<br>
 * [Decision Table 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE%20DMN%20Topic%20relevance.dmn)
 * [Decision Table 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE%20DMN%20Specialist.dmn)
 * [Decision Table 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE_DMN%20Topic%20forwarding.dmn)
-* [ChatBot] link to dialog flow
-* [Export of ChatBot](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/Chatbot.zip)
-* [Google Sheet](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)  ->Please log in with Gmail account or ask for access
-* [Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
+* [Workflow in Camunda](https://digibp.herokuapp.com/camunda/app/tasklist/default/#/?searchQuery=%5B%5D&filter=4802bb7f-f9ef-11ea-a35f-9a370aa1b3d1&sorting=%5B%7B%22sortBy%22:%22created%22,%22sortOrder%22:%22desc%22%7D%5D)
 * [Scenario in Make](https://eu1.make.com/29939/scenarios?folder=23367&tab=all)
 * [Export of Make](https://github.com/DigiBP/Chranz/tree/master/Artefact/Digitalisation)
-* [Workflow in Camunda](https://digibp.herokuapp.com/camunda/app/tasklist/default/#/?searchQuery=%5B%5D&filter=4802bb7f-f9ef-11ea-a35f-9a370aa1b3d1&sorting=%5B%7B%22sortBy%22:%22created%22,%22sortOrder%22:%22desc%22%7D%5D)
+* [ChatBot] link to dialog flow!!!!!!!!!!!!!!!!!!!!!!
+* [Export of ChatBot](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/Chatbot.zip)
 * [Website for Innovation Request](https://sites.google.com/view/chranz-idea-submission/home)
+* [Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
 * [own trained classifier](https://www.uclassify.com/manage/classifiers/team-chranz)
+* [Google Sheet](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)  ->Please log in with Gmail account or ask for access
 * [Real request example](https://docs.google.com/spreadsheets/d/1wlMzez6Ok9AFOHGrF36P1zcn8e3fAhBgoQruk6a3Q3c/edit#gid=0) ->Please log in with Gmail account or ask for access
 * [Wiki in GitHub](https://github.com/DigiBP/Chranz/wiki)
-* ANYTHING ELSE???????????????
+
