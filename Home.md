@@ -255,7 +255,7 @@ After removing the Webhook from this scenario process started to work without th
 
 # Video of the Workflow
 
-![test gif size]<img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_1.gif" width="400" height="790">
+![test gif size]<img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_1.gif" width="700" height="300">
 
 
 
