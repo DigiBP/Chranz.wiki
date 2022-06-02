@@ -93,8 +93,9 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 
 The process starts on the [Webpage](https://sites.google.com/view/chranz-idea-submission) where two options are offered to a submitter: to fill out the Google Form or to start a conversation with the Dialogflow Chatbot
 ![Website Chranz AG](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_home.png)<br>
+<br>
 On this page the process can be started with [Google Form](https://sites.google.com/view/chranz-idea-submission/google-form) 
-![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_google_form.png)<br>
+![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_google_form.png)<br><br>
 On this page the process can be started with [Chatbot](https://sites.google.com/view/chranz-idea-submission/chatbot)
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_dialogflow.png)
 
