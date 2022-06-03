@@ -171,7 +171,7 @@ Automatization in [make Step 8](https://eu1.make.com/29939/scenarios/276392/edit
 ![08_Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/08_Mail%20rejection%20IB.PNG)<br>
 
 E-mail which the submitter receives:<br>
-![Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20rejection%20IB.PNG)
+![Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20rejection%20IB.png)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
@@ -181,7 +181,7 @@ Automatization in [make Step 9](https://eu1.make.com/29939/scenarios/276393/edit
 ![09_Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/09_Mail%20confirmation%20Roadmap.PNG)<br>
 
 E-mail which the submitter receives:<br>
-![Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20Roadmap.PNG)
+![Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20Roadmap.png)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
