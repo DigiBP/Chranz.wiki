@@ -105,7 +105,7 @@ Start in [make Step 1 with Dialog Flow](https://eu1.make.com/29939/scenarios/276
 ![01_Start with Dialog Flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Dialog%20Flow.PNG)<br>
 
 Start in [make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260850/edit) with Form:
-![01_Start with Google Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG)<br>
+<img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG" height="200" />
 
 
 ### Step 2
@@ -115,8 +115,6 @@ Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit
 
 E-mail which the submitter receives:<br>
 ![Mail confirmation](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20receipt.PNG)
-
-<img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20receipt.PNG" height="100" />
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
