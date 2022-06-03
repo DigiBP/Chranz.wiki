@@ -255,6 +255,8 @@ After removing the Webhook from this scenario process started to work without th
 
 # Video of the Workflow
 
+![test gif](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google-form-1.gif)
+
 Request by Chatbot, cancelled because of the maturity level:<br>
 ![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot_1.gif)<br>
 [Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%201.mp4)
