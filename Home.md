@@ -114,7 +114,9 @@ Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit
 ![02_Mail confirmation receipt_fixed version](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt_fixed%20version.PNG)
 
 E-mail which the submitter receives:<br>
-![Mail confirmation](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20receipt.PNG | width=10)
+![Mail confirmation](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20receipt.PNG)
+
+<img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Mail%20confirmation%20receipt.PNG" height="100" />
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
