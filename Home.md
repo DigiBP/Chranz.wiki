@@ -105,7 +105,7 @@ Start in [make Step 1 with Dialog Flow](https://eu1.make.com/29939/scenarios/276
 ![01_Start with Dialog Flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Dialog%20Flow.PNG)<br>
 
 Start in [make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260850/edit) with Form:<br>
-<img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG" height="150" />
+<img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG" height="200" />
 
 
 ### Step 2
