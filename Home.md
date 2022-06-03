@@ -195,7 +195,7 @@ The first decision is made in the beginning of the process. This table will be u
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Decision Table 2
-To automate the process the following decision table shows which Business Analyst takes responsible for which topic. The topic list will be updated after the management board as well. Due to technical increase new topics can be detected and be relevant..
+To automate the process the following decision table shows which Business Analyst takes responsible for which topic. The topic list will be updated after the management board as well. Due to technical increase new topics can be detected and be relevant.
 ![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
