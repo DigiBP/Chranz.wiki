@@ -6,7 +6,7 @@
 
 ![Logo Banner](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/Chranz_logo_2.png)
 
-This page is used to document the results of a group project in the module “Digitalization of Business Processes” which is a part of the master’s program in Business Information Systems at the University of Applied Science Northern Switzerland (FHNW). The goal of this project is to identify a process within a selected organization that requires improvements and develop a solution for its digitalization.
+This page is used to document the results of a group project for the module “Digitalization of Business Processes” which is a part of the master’s program in Business Information Systems at the University of Applied Science Northern Switzerland (FHNW). The goal of this project is to identify a process within a selected organization that requires improvements and develop a solution for its digitalization.
 
 Authors: <br>
 * Anja Lambinus
@@ -59,7 +59,7 @@ To sum it up, due to the high level of manual activities, the process has a high
 
 # TO-BE Digitalized Process 
 
-To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation, Make, formerly known as Integromat, is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/TO_BE_process.png)  .
+To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation, Make, formerly known as Integromat, is used. Worth to mention, Uclassify, a machine learning web service where text classifiers can be created is used for innovation idea classification. A classifier was trained in Uclassify and leveraged in the Make scenario. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/TO_BE_process.png)  .
 
 The new digitalized process is shown on the following figure:
 ![to-be process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/TO_BE_process.png)
@@ -126,8 +126,8 @@ Automatisation in [make Step 3](https://eu1.make.com/29939/scenarios/265342/edit
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 4
-If the idea doesn't fit to the topic list it will be cancelled and the submitter is informed by e-mail.<br>
-Automatisation in [make Step 4](https://eu1.make.com/29939/scenarios/270941/edit):<br>
+If the idea doesn't fit to the topic list, it will be cancelled and the submitter is informed by e-mail.<br>
+Automatization in [make Step 4](https://eu1.make.com/29939/scenarios/270941/edit):<br>
 ![04_Mail rejection Topic](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/04_Mail%20rejection%20Topic.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -136,8 +136,8 @@ E-mail which the submitter receives:<br>
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 5
-If the topic will be forwarded to the Business Analyst the submitter will be informed by e-mail. <br>
-Automatisation in [make Step 5](https://eu1.make.com/29939/scenarios/270953/edit):<br>
+If the topic will be forwarded to the Business Analyst, the submitter will be informed by e-mail. <br>
+Automatization in [make Step 5](https://eu1.make.com/29939/scenarios/270953/edit):<br>
 ![05_Mail forward to BA](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/05_Mail%20forward%20to%20BA.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -146,8 +146,8 @@ E-mail which the submitter receives:<br>
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 6
-If the topic is not feasible the submitter get a e-mail with the reason of rejection.<br>
-Automatisation in [make Step 6](https://eu1.make.com/29939/scenarios/275146/edit):<br>
+If the topic is not feasible, the submitter gets a e-mail with the reason of rejection.<br>
+Automatization in [make Step 6](https://eu1.make.com/29939/scenarios/275146/edit):<br>
 ![06_Mail rejection feasibility](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/06_Mail%20rejection%20feasibility.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -156,8 +156,8 @@ E-mail which the submitter receives:<br>
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 7
-If it's an innovation idea the submitter will be informed about forwarding to Innovation Board.<br>
-Automatisation in [make Step 7](https://eu1.make.com/29939/scenarios/275148/edit):<br>
+If it's an innovation idea, the submitter will be informed about forwarding to Innovation Board.<br>
+Automatization in [make Step 7](https://eu1.make.com/29939/scenarios/275148/edit):<br>
 ![07_Mail forward to IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/07_Mail%20forward%20to%20IB.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -166,8 +166,8 @@ E-mail which the submitter receives:<br>
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 8
-If the topic is rejected by the Innovation Board the submitter is informed by e-mail. <br>
-Automatisation in [make Step 8](https://eu1.make.com/29939/scenarios/276392/edit):<br>
+If the topic is rejected by the Innovation Board, the submitter is informed by e-mail. <br>
+Automatization in [make Step 8](https://eu1.make.com/29939/scenarios/276392/edit):<br>
 ![08_Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/08_Mail%20rejection%20IB.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -176,8 +176,8 @@ E-mail which the submitter receives:<br>
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 9
-If the idea is accepted by the Innovation Board the submitter is informed that the project is put on Roadmap.<br>
-Automatisation in [make Step 9](https://eu1.make.com/29939/scenarios/276393/edit):<br>
+If the idea is accepted by the Innovation Board, the submitter is informed that the project is put on Roadmap.<br>
+Automatization in [make Step 9](https://eu1.make.com/29939/scenarios/276393/edit):<br>
 ![09_Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/09_Mail%20confirmation%20Roadmap.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -189,7 +189,7 @@ E-mail which the submitter receives:<br>
 Below all decision tables which are implemented in the process are listed and explained.
 
 ### Decision Table 1
-The first decision is made in the beginning of the process. This table will be updated once a year in the managment board after a strategic discussion. For example it was decided that only topics which are established in Switzerland are checked more in detail. The platform does not want to devote an above-average amount of resources to a pilot project. Additional to that some topics are more interesting than others. A reason could be, that in the past several ideas were already declined or the topic does not map with the strategy. 
+The first decision is made in the beginning of the process. This table will be updated once a year in the management board after a strategic discussion. For example it was decided that only topics which are established in Switzerland are checked more in detail. The platform does not want to devote an above-average amount of resources to a pilot project. Additional to that, some topics are more interesting than others. A reason could be that, in the past, several ideas were already declined or the topic does not map with the strategy. 
 ![DMN_topic_relevance](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_relevance.png)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
@@ -216,13 +216,12 @@ To make the process more transparent, the system then checks the request accordi
 
 The assessment by the Business Analyst is carried out manually. However, there are fixed criteria that have to be checked and thus define the decision about a further assessment.
 
-Also after the decision about the feasibility the submitter will be informed automatically again. If the feedback is positive, the Innovation Manager takes over again and prepares the request for the Innovation Board. The final decision is deliberately made manually, since everyone on the board should stand behind it and no investment should be made on the basis of a DMN table.
+Also after the decision about the feasibility, the submitter will be informed automatically again. If the feedback is positive, the Innovation Manager takes over again and prepares the request for the Innovation Board. The final decision is deliberately made manually, since everyone on the board should stand behind it and no investment should be made on the basis of a DMN table.
 
-At the end, the Innovation Board is again informed by e-mail and, if the decision is positive, the innovation is placed on the roadmap.
+At the end, the Innovation Board is again informed by e-mail, and if the decision is positive, the innovation is placed on the roadmap.
 
 # Conclusion
-With the redesign a large part could be automated and the satisfaction internally as well as with the submitters could be increased.
-Especially the automatic sending of e-mails with intermediate information could increase the satisfaction of the submitter. 
+With the redesign, a large part could be automated and the satisfaction internally as well as with the submitters could be increased. Especially the automatic sending of e-mails with intermediate information could increase the satisfaction of the submitter. 
 
 The newly clearly defined rules do not only help internally with the decision. Thanks to them, the rejections can be better justified and are more comprehensible for the submitters. The decision table with the relevant topics is discussed with all customers in January and adjusted if necessary. 
 
@@ -230,7 +229,7 @@ Thanks to the overview in Camunda, it is always clearly visible at which point t
 
 Basically, the problem points could be eliminated and satisfaction increased. Only the overall processing time could not be improved. However, this is difficult to achieve because the Innovation Board only meets once a month and makes the final decision on an introduction. On the other hand, the processing time of the employees could be reduced. 
 
-The proof of concept could successfully completed with the digitalisation of the innovation process. This allows further optimisation in other processes like Roadmap planning or Change Request. If this happen those process can be connected to each other.
+The proof of concept could successfully completed with the digitalization of the innovation process. This allows further optimization in other processes like Roadmap planning or Change Request. If this happen those process can be connected to each other.
 
 **Positive**
 
