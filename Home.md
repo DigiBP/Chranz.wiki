@@ -39,7 +39,7 @@ __**Quality of request**__
 
 * Unstructured by e-mail with bad information content 
 
-* Must-information are not published yet and therefore not covered in the request
+* The list of required information is not published yet and therefore not covered in the request
 
 __**Innovation ideas are listed on a PowerPoint**__
 
@@ -59,7 +59,7 @@ To sum it up, due to the high level of manual activities, the process has a high
 
 # TO-BE Digitalized Process 
 
-To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation make formerly Integromat is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/TO_BE_process.png)  .
+To set a good example, the Innovation Manager looked at how to fix the problems. He concluded that the process should be automated as far as possible and monitored using a workflow tool. He decided to use Camunda to control the workflow. For the automation, Make, formerly known as Integromat, is used. Furthermore, the process will be checked so that the necessary quality can be ensured. A more detailed view of the process can be found also at the following link [TO-BE Process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/TO_BE_process.png)  .
 
 The new digitalized process is shown on the following figure:
 ![to-be process Chranz](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/TO_BE_process.png)
