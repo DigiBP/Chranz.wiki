@@ -195,7 +195,7 @@ The first decision is made in the beginning of the process. This table will be u
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Decision Table 2
-To automate the process the following decision table shows which Business Analyst takes responsible for which topic. All topics have a specialist even if the topic is not relevant at the moment. If a change in the first table is made the second decision table is still working.
+To automate the process the following decision table shows which Business Analyst takes responsible for which topic. The topic list will be updated after the management board as well. Due to technical increase new topics can be detected and be relevant..
 ![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
@@ -313,5 +313,6 @@ Request by Google form, idea accepted:<br>
 * [Google Sheet for Google Form](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)  -> Please log in with Gmail account or ask for access
 * [Google Sheet for Chatbot](https://docs.google.com/spreadsheets/d/15mPaGehm32Bxs6qGlBPsQkI-NH1no8703--bKqPQDg8/edit#gid=0)  -> Please log in with Gmail account or ask for access
 * [Real request example](https://github.com/DigiBP/Chranz/blob/master/Artefact/various/Real%20case%20example.png)
+* [Powerpoint]()
 * [Wiki in GitHub](https://github.com/DigiBP/Chranz/wiki)
 
