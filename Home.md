@@ -244,13 +244,17 @@ The proof of concept could successfully completed with the digitalization of the
 * Process time could not be reduced as the Innovation Board is needed for final positive decision
 * The innovation process has no interface to the roadmap or Change Request at the moment. In this case the request cannot be forwarded automated, the innovation process has to be cancelled and the other process has to be started manually
 
-# Error handling
-Initially the scenario for the Step 2 - automatically sending email to submitter after he/she submit the form, was created with a Webhook. But the execution of the process took a long time and the scenario had to be run several times manually until the necessary variables were received to automatically send the email. 
+# Error Handling
+Initially the scenario for the Step 2 - automatically sending email to submitter, was created with a Webhook and the process was running perfectly. But we were aware of the weakness of our process, i.e. if any of the service tasks crashes, the process would get stuck, that's why we tried to test our process with hundreds of requests. At one point of time, the service task of sending email confirmation of receival of innovation idea started to show problems. There is a lag in time till the external task appears on the worklist, and as the Webhook is constantly pulling tasks, the scenario would get a task without any variable values, resulting in the crash of the scenario. The scenario would to be run several times manually until the necessary variables were received to automatically send the email. 
 Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit):
 ![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
-After removing the Webhook from this scenario process started to work without this issue. To solve the possible problem with a waiting time the filter was implemented for the connection of "HTTP make a request" and "Send an email" elements. The scenario will be executed after getting the needed variable "submitterEmail" and it will wait until it gets the variable, but it will not crush. So for the final version it was decided to keep this version. 
+Sleep (Tools) of 10s was tried without success.
+
+To solve the possible problem of a scenario crash because of network waiting time, a filter was implemented for the connection of "HTTP make a request" and "Send an email" elements. The scenario will be executed after getting the needed variable "submitterEmail" (and therefore all other variables) and it will wait until it gets the variable, but it will not crush. So for the final version it was decided to keep this version. 
 
 ![02_Mail confirmation receipt_fixed version](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt_fixed%20version.PNG)
+
+The rest of the email sending service tasks endured the hundreds of tests and function perfectly, so we believe their risks of crashes are relatively low, however, if in the future, some of them experience similar problems, the solution could be quite easily implemented.
 
 # Video of the Workflow
 
