@@ -101,17 +101,17 @@ The data collected from the Google Form and the Chatbot then is stored in two se
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/google%20sheet.PNG)
 
 Afterwards it is sent to Camunda’s engine from Integromat as a post request containing all necessary data for the application process and the process starts automatically according the rules in make.<br>
-Start in [make Step 1 with Dialog Flow](https://eu1.make.com/29939/scenarios/276874/edit) with Chatbot:
+Start in [make Step 1 with Dialog Flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/01_Start%20with%20Chatbot.json) with Chatbot:
 ![01_Start with Dialog Flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Dialog%20Flow.PNG)<br>
 
-Start in [make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260850/edit) with Form:<br>
+Start in [make Step 1 with Google Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/01_Start%20with%20Google%20Form.json) with Form:<br>
 <img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG" height="200" />
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 2
 After submitting the form a confirmation e-mail is send automatically.<br>
-Automatisation in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit):<br>
+Automatisation in [make Step 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/02_Mail%20confirmation%20receipt.json):<br>
 ![02_Mail confirmation receipt_fixed version](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt_fixed%20version.PNG)
 
 E-mail which the submitter receives:<br>
@@ -121,14 +121,14 @@ E-mail which the submitter receives:<br>
 
 ### Step 3
 The topic is set from Uclassify based on the text in innovation idea.<br>
-Automatisation in [make Step 3](https://eu1.make.com/29939/scenarios/265342/edit):<br>
+Automatisation in [make Step 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/03_Uclassify.json):<br>
 ![03_Uclassify](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/03_Uclassify.PNG)<br>
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 4
 If the idea doesn't fit to the topic list, it will be cancelled and the submitter is informed by e-mail.<br>
-Automatization in [make Step 4](https://eu1.make.com/29939/scenarios/270941/edit):<br>
+Automatization in [make Step 4](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/04_Mail%20rejection%20Topic.json):<br>
 ![04_Mail rejection Topic](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/04_Mail%20rejection%20Topic.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -138,7 +138,7 @@ E-mail which the submitter receives:<br>
 
 ### Step 5
 If the topic will be forwarded to the Business Analyst, the submitter will be informed by e-mail. <br>
-Automatization in [make Step 5](https://eu1.make.com/29939/scenarios/270953/edit):<br>
+Automatization in [make Step 5](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/05_Mail%20forward%20to%20BA.json):<br>
 ![05_Mail forward to BA](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/05_Mail%20forward%20to%20BA.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -148,7 +148,7 @@ E-mail which the submitter receives:<br>
 
 ### Step 6
 If the topic is not feasible, the submitter gets a e-mail with the reason of rejection.<br>
-Automatization in [make Step 6](https://eu1.make.com/29939/scenarios/275146/edit):<br>
+Automatization in [make Step 6](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/06_Mail%20rejection%20feasibility.json):<br>
 ![06_Mail rejection feasibility](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/06_Mail%20rejection%20feasibility.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -158,7 +158,7 @@ E-mail which the submitter receives:<br>
 
 ### Step 7
 If it's an innovation idea, the submitter will be informed about forwarding to Innovation Board.<br>
-Automatization in [make Step 7](https://eu1.make.com/29939/scenarios/275148/edit):<br>
+Automatization in [make Step 7](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/07_Mail%20forward%20to%20IB.json):<br>
 ![07_Mail forward to IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/07_Mail%20forward%20to%20IB.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -168,7 +168,7 @@ E-mail which the submitter receives:<br>
 
 ### Step 8
 If the topic is rejected by the Innovation Board, the submitter is informed by e-mail. <br>
-Automatization in [make Step 8](https://eu1.make.com/29939/scenarios/276392/edit):<br>
+Automatization in [make Step 8](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/08_Mail%20rejection%20IB.json):<br>
 ![08_Mail rejection IB](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/08_Mail%20rejection%20IB.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -178,7 +178,7 @@ E-mail which the submitter receives:<br>
 
 ### Step 9
 If the idea is accepted by the Innovation Board, the submitter is informed that the project is put on Roadmap.<br>
-Automatization in [make Step 9](https://eu1.make.com/29939/scenarios/276393/edit):<br>
+Automatization in [make Step 9](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/09_Mail%20confirmation%20Roadmap.json):<br>
 ![09_Mail confirmation Roadmap](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/09_Mail%20confirmation%20Roadmap.PNG)<br>
 
 E-mail which the submitter receives:<br>
@@ -265,35 +265,27 @@ The rest of the email sending service tasks endured the hundreds of tests and fu
 
 Request by Chatbot, cancelled because of the maturity level:<br>
 ![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot-1.gif)<br>
-[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%201.mp4)
 
 Request by Chatbot, cancelled because of the feasibilty analysis:<br>
 ![Chatbot 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot-2.gif)<br>
-[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%202.mp4)
 
 Request by Chatbot, cancelled because of Innovation Board decision:<br>
 ![Chatbot 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%203.gif)<br>
-[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%203.mp4)
 
 Request by Chatbot, idea accepted:<br>
 ![Chatbot 4](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%204.gif)<br>
-[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot%20.mp4)
 
 Request by Google form, cancelled because of the maturity level:<br>
 ![Google form 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google-form-1.gif)<br>
-[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google%20form%201.mp4)
 
 Request by Google form, cancelled because of the feasibilty analysis:<br>
 ![Google form 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google-form-2.gif)<br>
-[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google%20form%202.mp4)
 
 Request by Google form, cancelled because of Innovation Board decision:<br>
 ![google form 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google-form-3.gif)<br>
-[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google%20form%203.mp4)
 
 Request by Google form, idea accepted:<br>
 ![google form 4](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google-form-4.gif)<br>
-[Link to mp4 video](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Google%20form%204.mp4)
 
 # Artefact
 
@@ -301,14 +293,15 @@ Request by Google form, idea accepted:<br>
 * [Workflow in Camunda](https://digibp.herokuapp.com/camunda/app/tasklist/default/#/?searchQuery=%5B%5D&filter=4802bb7f-f9ef-11ea-a35f-9a370aa1b3d1&sorting=%5B%7B%22sortBy%22:%22created%22,%22sortOrder%22:%22desc%22%7D%5D)
 * [Scenario in Make](https://eu1.make.com/29939/scenarios?folder=23367&tab=all)
 * [Export of Make](https://github.com/DigiBP/Chranz/tree/master/Artefact/Digitalisation)
-* [ChatBot](https://dialogflow.cloud.google.com/#/agent/chranzinnovationideaappli-mudw/intents)
-* [Export of ChatBot](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/Chatbot.zip)
+* [Dialogflow - ChatBot](https://dialogflow.cloud.google.com/#/agent/chranzinnovationideaappli-mudw/intents)
+* [Export of Dialogflow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/Chatbot.zip)
 * [Website for Innovation Request](https://sites.google.com/view/chranz-idea-submission/home)
 * [Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
 * [Uclassify (own trained)](https://www.uclassify.com/manage/classifiers/team-chranz)
 * [Google Sheet for Google Form](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)  -> Please log in with Gmail account or ask for access
 * [Google Sheet for Chatbot](https://docs.google.com/spreadsheets/d/15mPaGehm32Bxs6qGlBPsQkI-NH1no8703--bKqPQDg8/edit#gid=0)  -> Please log in with Gmail account or ask for access
 * [Real request example](https://github.com/DigiBP/Chranz/blob/master/Artefact/various/Real%20case%20example.png)
+* [Video of the workflow](https://github.com/DigiBP/Chranz/tree/master/Artefact/Video)
 * [Powerpoint](https://github.com/DigiBP/Chranz/tree/master/Artefact/Pitch)
 * [Wiki in GitHub](https://github.com/DigiBP/Chranz/wiki)
 
