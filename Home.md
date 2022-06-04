@@ -186,7 +186,7 @@ E-mail which the submitter receives:<br>
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
-## Decision Table
+## Decision Tables
 Below all decision tables which are implemented in the process are listed and explained.
 
 ### Decision Table 1
