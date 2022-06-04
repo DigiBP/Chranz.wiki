@@ -246,7 +246,7 @@ The proof of concept could successfully completed with the digitalization of the
 * The innovation process has no interface to the roadmap or Change Request at the moment. In this case the request cannot be forwarded automated, the innovation process has to be cancelled and the other process has to be started manually
 
 # Error Handling
-Initially the scenario for the [Step 2l(https://github.com/DigiBP/Chranz/wiki#step-2) - automatically sending email to submitter, was created with a Webhook and the process was running perfectly. 
+Initially the scenario for the [Step 2](https://github.com/DigiBP/Chranz/wiki#step-2) - automatically sending email to submitter, was created with a Webhook and the process was running perfectly. 
 
 ![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
 
