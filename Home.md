@@ -255,7 +255,7 @@ But we were aware of the weakness of our process, i.e., if any of the service ta
 Sleep (Tools) of 10s was tried without success.
 
 To solve the possible problem of a scenario crash because of network waiting time, a filter was implemented for the connection of "HTTP make a request" and "Send an email" elements. The scenario will be executed after getting the needed variable "submitterEmail" (and therefore all other variables) and it will wait until it gets the variable, but it will not crush. So for the final version it was decided to keep this version. 
-Automatization in [make Step 2](https://eu1.make.com/29939/scenarios/260803/edit):
+Automatization in [make Step 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/02_Mail%20confirmation%20receipt.json):
 
 ![02_Mail confirmation receipt_fixed version](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt_fixed%20version.PNG)
 
@@ -265,7 +265,6 @@ The rest of the email sending service tasks endured the hundreds of tests and fu
 
 Request by Chatbot, cancelled because of the maturity level:<br>
 ![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot-1.gif)<br>
-
 Request by Chatbot, cancelled because of the feasibilty analysis:<br>
 ![Chatbot 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot-2.gif)<br>
 
