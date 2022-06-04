@@ -298,6 +298,7 @@ Request by Google form, idea accepted:<br>
 
 # Artefact
 
+* [BPM-Processes inclusive DMN](https://github.com/DigiBP/Chranz/tree/master/Artefact/Processes)
 * [AS-IS Process Chranz BPMN](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/AS_IS_process.bpmn)
 * [TO-BE Process Chranz BPMN](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE_process.bpmn)
 * [Decision Table 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE%20DMN%20Topic%20relevance.dmn)
@@ -310,10 +311,10 @@ Request by Google form, idea accepted:<br>
 * [Export of ChatBot](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/Chatbot.zip)
 * [Website for Innovation Request](https://sites.google.com/view/chranz-idea-submission/home)
 * [Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
-* [own trained classifier](https://www.uclassify.com/manage/classifiers/team-chranz)
+* [Uclassify (own trained)](https://www.uclassify.com/manage/classifiers/team-chranz)
 * [Google Sheet for Google Form](https://docs.google.com/spreadsheets/d/12_H4ggEeasLXEfT72080FYjWcgoR6u0-_e9bJkWn5hs/edit?resourcekey#gid=486389669)  -> Please log in with Gmail account or ask for access
 * [Google Sheet for Chatbot](https://docs.google.com/spreadsheets/d/15mPaGehm32Bxs6qGlBPsQkI-NH1no8703--bKqPQDg8/edit#gid=0)  -> Please log in with Gmail account or ask for access
 * [Real request example](https://github.com/DigiBP/Chranz/blob/master/Artefact/various/Real%20case%20example.png)
-* [Powerpoint]()
+* [Powerpoint](https://github.com/DigiBP/Chranz/tree/master/Artefact/Pitch)
 * [Wiki in GitHub](https://github.com/DigiBP/Chranz/wiki)
 
