@@ -265,6 +265,7 @@ The rest of the email sending service tasks endured the hundreds of tests and fu
 
 Request by Chatbot, cancelled because of the maturity level:<br>
 ![Chatbot 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot-1.gif)<br>
+
 Request by Chatbot, cancelled because of the feasibilty analysis:<br>
 ![Chatbot 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Video/Chatbot-2.gif)<br>
 
