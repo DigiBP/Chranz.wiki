@@ -248,8 +248,7 @@ The proof of concept could successfully completed with the digitalization of the
 # Error Handling
 Initially the scenario for the Step 2 - automatically sending email to submitter, was created with a Webhook and the process was running perfectly. 
 
-![02_Mail confirmation receipt]
-(https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
+![02_Mail confirmation receipt](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/02_Mail%20confirmation%20receipt.PNG)
 
 But we were aware of the weakness of our process, i.e., if any of the service tasks crashes, the process would get stuck, that's why we tried to test our process with hundreds of requests. At one point of time, the service task of sending email confirmation of receipt of innovation idea started to show problems. There is a lag in time till the external task appears on the worklist, and as the Webhook is constantly pulling tasks, the scenario would get a task without any variable values, resulting in the crash of the scenario. The scenario would need to be run several times manually until the necessary variables were received to automatically send the email. 
 
