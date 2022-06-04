@@ -298,15 +298,10 @@ Request by Google form, idea accepted:<br>
 # Artefact
 
 * [BPM-Processes inclusive DMN](https://github.com/DigiBP/Chranz/tree/master/Artefact/Processes)
-* [AS-IS Process Chranz BPMN](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/AS_IS_process.bpmn)
-* [TO-BE Process Chranz BPMN](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE_process.bpmn)
-* [Decision Table 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE%20DMN%20Topic%20relevance.dmn)
-* [Decision Table 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE%20DMN%20Specialist.dmn)
-* [Decision Table 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE_DMN%20Topic%20forwarding.dmn)
 * [Workflow in Camunda](https://digibp.herokuapp.com/camunda/app/tasklist/default/#/?searchQuery=%5B%5D&filter=4802bb7f-f9ef-11ea-a35f-9a370aa1b3d1&sorting=%5B%7B%22sortBy%22:%22created%22,%22sortOrder%22:%22desc%22%7D%5D)
 * [Scenario in Make](https://eu1.make.com/29939/scenarios?folder=23367&tab=all)
 * [Export of Make](https://github.com/DigiBP/Chranz/tree/master/Artefact/Digitalisation)
-* [ChatBot] link to dialog flow!!!!!!!!!!!!!!!!!!!!!!
+* [ChatBot](https://dialogflow.cloud.google.com/#/agent/chranzinnovationideaappli-mudw/intents)
 * [Export of ChatBot](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/Chatbot.zip)
 * [Website for Innovation Request](https://sites.google.com/view/chranz-idea-submission/home)
 * [Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
