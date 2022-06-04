@@ -107,6 +107,7 @@ Start in [make Step 1 with Dialog Flow](https://eu1.make.com/29939/scenarios/276
 Start in [make Step 1 with Google Form](https://eu1.make.com/29939/scenarios/260850/edit) with Form:<br>
 <img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG" height="200" />
 
+[Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Step 2
 After submitting the form a confirmation e-mail is send automatically.<br>
