@@ -72,7 +72,7 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 
 | AS-IS process | Description   |TO-BE process  | Description   |      Link     |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ![as-is start](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_start.PNG)  | The submitter send an e-mail to the Innovation Manager who has to confirm the receipt manually. The quality of the request is often insufficient, as no clear rules are set and no template exist. | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_start.PNG)| With the new process the submitter can go to the innovation website and submit the idea by a form or chatbot. All necessary information are submitted. Additional to that the submitter gets an automated e-mail with the confirmation of receipt. | [Step 1 (structured request)](https://github.com/DigiBP/Chranz/wiki#step-1) <br><br>[Step 2 (Mail confirmation)](https://github.com/DigiBP/Chranz/wiki#step-2) | 
+| ![as-is start](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_start.PNG)  | The submitter send an e-mail to the Innovation Manager who has to confirm the receipt manually. The quality of the request is often insufficient, as no clear rules are set and no template exist. | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_start.PNG)| With the new process the submitter can go to the innovation website and submit the idea by a form or Chatbot. All necessary information are submitted. Additional to that the submitter gets an automated e-mail with the confirmation of receipt. | [Step 1 (structured request)](https://github.com/DigiBP/Chranz/wiki#step-1) <br><br>[Step 2 (Mail confirmation)](https://github.com/DigiBP/Chranz/wiki#step-2) | 
 | - | - |![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_uclassify.PNG) | With the new process, the topic of the request is set with a classifier, which is used for the first decision. Nevertheless the Innovation Manager gets the request afterwards and has the possibility to specify the request or change the topic.| [Step 3](https://github.com/DigiBP/Chranz/wiki#step-3)| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_check_idea.PNG) | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_check_idea.PNG)| According to fixed rules the topic will be classified as relevant or not.  | [Decision 1](https://github.com/DigiBP/Chranz/wiki#decision-table-1) |
 | ![as-is check idea](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_check_idea.PNG) | At this point the idea is checked by the Innovation Manager. If the request is not complete or unclear, he will contact the submitter to specify. Afterwards the Innovation Manager decide if the request ist intereesting and a deeper analysis is needed or the topic is not relevant. | ![to-be check idea](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_check_idea.PNG) ![to-be relevance](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_relevance.PNG)| In the new process the idea is still checked by the Innovation Manager self. She has the possibility to make changes as well for the topic so that the Decision table will work properly. According the decision table the topic will be forwarded to Buisness Analyst or cancelled.| [Decision 1](https://github.com/DigiBP/Chranz/wiki#decision-table-1) |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_1.PNG)  | If the topic is not relevant an information e-mail with reject reason was sent to the requester by the Innovation Manager.  | ![to be cancel 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_1.PNG)  | This step is now automatized and the e-mail is sent from the system.  | [Step 4](https://github.com/DigiBP/Chranz/wiki#step-4)  |
@@ -82,10 +82,10 @@ Below a comparison of all steps of the process between AS-IS and TO-BE is made t
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.1.PNG)  ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_2.2.PNG)| If the topic is rejected, the Business Analyst informs the Innovation Manager, who has to send an e-mail on her self.| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_2.PNG) | After changing the process, the e-mail is sent automatically when the idea isn't feasible and the Innovation Manager does not need to be involved.  |  [Step 6](https://github.com/DigiBP/Chranz/wiki#step-6)  |
 | - | -  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_inform_2.PNG)| Like usual, in the new process the submitter gets informed about the forwarding to the next stage, when the idea is accepted.  | [Step 7](https://github.com/DigiBP/Chranz/wiki#step-7)  |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_forward_im.PNG)  | To make sure that the idea will be discussed, the Innovation Manager needs to be informed about the analysis.  | -  | -  | - |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_innoboard.PNG)  | The Innovation Manager prepare the slides with the necessary information that the topic can be discussed in the Innovation Board for a final decision.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_innoboard.PNG)  |With the workflow process the Innovation Manager gets the task automatically in Camunda. The step self could not be optimised. The Innovation Manager has still to prepare the presentation and take the topic to the Innovation Board for the final decision.| - |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_innoboard.PNG)  | The Innovation Manager prepare the slides with the necessary information that the topic can be discussed in the Innovation Board for a final decision.   | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_innoboard.PNG)  |With the workflow process the Innovation Manager gets the task automatically in Camunda. The step self could not be optimised. The Innovation Manager has still to prepare the presentation and take the topic to the Innovation Board for the final decision.| User Task |
 | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_cancel_3.PNG)  | As before, if the topic is declined, the Innovation Manager inform manually the submitter.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_cancel_3.PNG)  | The system sends the automated information like before.  | [Step 8](https://github.com/DigiBP/Chranz/wiki#step-8)  |
 |![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_accepted.PNG)  | If the topic is accepted, it is the first time that the submitter gets informed about the status. This task is done by the innovation manager.  | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_confirm_3.PNG)  | The e-mail for the confirmation of the idea is sent by the system too.| [Step 9](https://github.com/DigiBP/Chranz/wiki#step-9)  |
-| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_roadmap.PNG)  | As soon the topic is accepted it has to be put on the project roadmap for the project planning. | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_roadmap.PNG)  | This step is still done by the Innovation Manager.  | -  |
+| ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/as_is_roadmap.PNG)  | As soon the topic is accepted it has to be put on the project roadmap for the project planning. | ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/to_be_roadmap.PNG)  | This step is still done by the Innovation Manager.  | User Task  |
 
 ## Digitalization steps 
 Below the digitalized steps are described in detail:
@@ -94,9 +94,9 @@ Below the digitalized steps are described in detail:
 
 The process starts on the [Webpage](https://sites.google.com/view/chranz-idea-submission) where two options are offered to a submitter: to fill out the [Google Form](https://sites.google.com/view/chranz-idea-submission/google-form) or to start a conversation with the [Chatbot](https://sites.google.com/view/chranz-idea-submission/chatbot).
 ![Website Chranz AG](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_home.png)<br><br>
-On this page the process can be started with [Google Form](https://sites.google.com/view/chranz-idea-submission/google-form) 
+On this page the process can be started with [Google Form](https://sites.google.com/view/chranz-idea-submission/google-form).
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_google_form.png)<br><br>
-On this page the process can be started with [Chatbot](https://sites.google.com/view/chranz-idea-submission/chatbot)
+On this page the process can be started with [Chatbot](https://sites.google.com/view/chranz-idea-submission/chatbot).
 ![](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/website_dialogflow.png)
 
 The data collected from the Google Form and the Chatbot then is stored in two separate databases in a form of Google Sheets:
@@ -192,21 +192,21 @@ E-mail which the submitter receives:<br>
 Below all decision tables which are implemented in the process are listed and explained.
 
 ### Decision Table 1
-The first decision is made in the beginning of the process. This table will be updated once a year in the management board after a strategic discussion. For example it was decided that only topics which are established in Switzerland are checked more in detail. The platform does not want to devote an above-average amount of resources to a pilot project. Additional to that, some topics are more interesting than others. A reason could be that, in the past, several ideas were already declined or the topic does not map with the strategy:
+The first decision is made in the beginning of the process. This table will be updated once a year in the management board after a strategic discussion. For example it was decided that only topics which are established in Switzerland are checked more in detail. The platform does not want to devote an above-average amount of resources to a pilot project. Additional to that, some topics are more interesting than others. A reason could be that, in the past, several ideas were already declined or the topic does not map with the strategy.<br>
 Link to export of [DMN Table 1](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE%20DMN%20Topic%20relevance.dmn).<br>
 ![DMN_topic_relevance](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_relevance.png)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Decision Table 2
-To automate the process the following decision table shows which Business Analyst takes responsible for which topic. The topic list will be updated after the management board as well. Due to technical increase new topics can be detected and be relevant.
+To automate the process the following decision table shows which Business Analyst takes responsible for which topic. The topic list will be updated after the management board as well. Due to technical increase new topics can be detected and be relevant.<br>
 Link to export of [DMN Table 2](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE%20DMN%20Specialist.dmn).<br>
 ![DMN_specialist](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_specialist.png)
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
 ### Decision Table 3
-The last table is relevant for the deeper analysis. according to this table the Business Analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request.
+The last table is relevant for the deeper analysis. according to this table the Business Analyst can give feedback about the feasibility. It can happen that the topic is feasible but is more an operative topic. In this case it will be rejected in the innovation process but the submitter will be informed and he can open a regular change request.<br>
 Link to export of [DMN Table 3](https://github.com/DigiBP/Chranz/blob/master/Artefact/Processes/TO_BE_DMN%20Topic%20forwarding.dmn).<br>
 ![DMN_topic_forwarding](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/DMN_topic_forwarding.png)
 
@@ -214,7 +214,7 @@ Link to export of [DMN Table 3](https://github.com/DigiBP/Chranz/blob/master/Art
 
 ## Improvements
 
-Newly, the requests are only accepted by means of a Google form or via a conversation with the DialogFlow chatbot. Thanks to this options, the submitter knows immediately which information has to be provided. By submitting the form or by finishing a conversation with the chatbot, automatically triggered e-mails inform the submitter about all the status of the request changes.
+Newly, the requests are only accepted by means of a Google form or via a conversation with the DialogFlow Chatbot. Thanks to this options, the submitter knows immediately which information has to be provided. By submitting the form or by finishing a conversation with the Chatbot, automatically triggered e-mails inform the submitter about all the status of the request changes.
 
 To facilitate the work of the Innovation Manager, the request is checked immediately after receipt and automatically assigned to a topic using text mining. However, the Innovation Manager still has the possibility to intervene and eliminate any ambiguities in the request.
 
@@ -227,9 +227,9 @@ Also after the decision about the feasibility, the submitter will be informed au
 At the end, the Innovation Board is again informed by e-mail, and if the decision is positive, the innovation is placed on the roadmap.
 
 # Conclusion
-With the redesign, a large part could be automated and the satisfaction internally as well as with the submitters could be increased. Especially the automatic sending of e-mails with intermediate information could increase the satisfaction of the submitter. 
+With the redesign, a large part could be automated and the satisfaction internally as well as with the submitters could be increased. Especially the automatic sending of e-mails with intermediate information and the new created website where the request can be placed and additional information could increase the satisfaction of the submitter. 
 
-The newly clearly defined rules do not only help internally with the decision. Thanks to them, the rejections can be better justified and are more comprehensible for the submitters. The decision table with the relevant topics is discussed with all customers in January and adjusted if necessary. 
+The newly clearly defined rules do not only help internally with the decision. Thanks to them, the rejections can be better justified and are more comprehensible for the submitters. The decision table with the relevant topics is discussed with all customers in January and adjusted if necessary and clearly communicated on the website. 
 
 Thanks to the overview in Camunda, it is always clearly visible at which point the request stands and thanks to the order placement via Camunda, the e-mail flood could be reduced a bit. It is also ensured that no request is forgotten anymore.
 
@@ -244,6 +244,8 @@ The proof of concept could successfully completed with the digitalization of the
 * The requester is informed regularly per e-mail about the status 
 * The decisions for a cancellation or go further are clear defined 
 * The working time per employee could be reduced due to automated tasks
+* Website for the Innovation Process is created and includes the Chatbot and Google Form and additional information 
+
 
 **Negative**
 
@@ -298,7 +300,7 @@ Request by Google form, idea accepted:<br>
 * [Workflow in Camunda](https://digibp.herokuapp.com/camunda/app/tasklist/default/#/?searchQuery=%5B%5D&filter=4802bb7f-f9ef-11ea-a35f-9a370aa1b3d1&sorting=%5B%7B%22sortBy%22:%22created%22,%22sortOrder%22:%22desc%22%7D%5D)
 * [Scenario in Make](https://eu1.make.com/29939/scenarios?folder=23367&tab=all)
 * [Export of Make](https://github.com/DigiBP/Chranz/tree/master/Artefact/Digitalisation)
-* [Dialogflow - ChatBot](https://dialogflow.cloud.google.com/#/agent/chranzinnovationideaappli-mudw/intents)
+* [Dialogflow - Chatbot](https://dialogflow.cloud.google.com/#/agent/chranzinnovationideaappli-mudw/intents)
 * [Export of Dialogflow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/Chatbot.zip)
 * [Website for Innovation Request](https://sites.google.com/view/chranz-idea-submission/home)
 * [Google Form](https://docs.google.com/forms/d/1DukQfGMOBTPh1xMke2oEadI8fDVndSchzFRHwLMm8UQ/edit)
