@@ -107,7 +107,7 @@ Link to export of [make Step 1 with Dialog Flow](https://github.com/DigiBP/Chran
 ![01_Start with Dialog Flow](https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Dialog%20Flow.PNG)<br>
 
 Link to export of [make Step 1 with Google Form](https://github.com/DigiBP/Chranz/blob/master/Artefact/Digitalisation/01_Start%20with%20Google%20Form.json).<br>
-![01_Start with Google Form]<img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG" height="200" />
+<img src="https://github.com/DigiBP/Chranz/blob/master/Artefact/Images/01_Start%20with%20Google%20Form.PNG" height="200" />
 
 [Go back to the table](https://github.com/DigiBP/Chranz/wiki#comparative-analysis)
 
